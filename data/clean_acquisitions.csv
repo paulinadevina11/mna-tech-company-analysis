@@ -1,0 +1,1428 @@
+id,parent_company,acquisition_year,acquisition_month,acquired_company,business,country,acquisition_price,category,derived_products
+1,Apple,1988,Mar,Network Innovations,Software,Unknown,,Unknown,-
+2,Apple,1988,Jun,Orion Network Systems,Computer Software,Unknown,,Unknown,-
+3,Apple,1988,Jun,Styleware,Computer software,Unknown,,Unknown,-
+4,Apple,1988,Jul,Nashoba Systems,Computer software,Unknown,,Unknown,-
+5,Apple,1989,Jan,Coral Software,Computer software,Unknown,,Unknown,-
+6,Apple,1997,Feb,NeXT,Unix-like hardware and software platform,Unknown,404000000.0,Unknown,-
+7,Apple,1997,Sep,Power Computing Corporation,Macintosh clones,Unknown,110000000.0,Unknown,-
+8,Apple,1999,Jan,Xemplar Education,Software,Unknown,4926000.0,Unknown,-
+9,Apple,1999,Nov,Raycer Graphics,Computer graphic chips,Unknown,15000000.0,Unknown,-
+10,Apple,2000,Jan,NetSelector,Internet software,Unknown,,Unknown,-
+11,Apple,2000,Apr,Astarte-DVD Authoring Software,Software,Unknown,,Unknown,-
+12,Apple,2000,-,SoundJam MP,Software,Unknown,,Unknown,-
+13,Apple,2001,-,Bluefish Labs,Productivity software,Unknown,,Unknown,-
+14,Apple,2001,May,bluebuzz,Internet service provider (ISP),Unknown,,Unknown,-
+15,Apple,2001,Jul,Spruce Technologies,Graphics software,Unknown,14900000.0,Unknown,-
+16,Apple,2001,Dec,PowerSchool,Online info systems services,Unknown,66100000.0,Unknown,-
+17,Apple,2002,Feb,Nothing Real,Special effects software,Unknown,15000000.0,Unknown,-
+18,Apple,2002,Apr,Zayante,FireWire chips and software,Unknown,13000000.0,Unknown,-
+19,Apple,2002,Jun,Silicon Grail Corp-Chalice,Digital effects software,Unknown,20000000.0,Unknown,-
+20,Apple,2002,Jun,Propel Software,internet and network optimization for wireless carriers,Unknown,,Unknown,-
+21,Apple,2002,Jun,Prismo Graphics,Special-effects titling software for film and video,Unknown,20000000.0,Unknown,-
+22,Apple,2002,Jul,Emagic,Music production software,Unknown,30000000.0,Unknown,-
+23,Apple,2005,Mar,SchemaSoft,Software,Unknown,,Unknown,-
+24,Apple,2005,Apr,FingerWorks,Gesture recognition company,Unknown,,Unknown,-
+25,Apple,2006,Oct,Silicon Color,Software,Unknown,,Unknown,-
+26,Apple,2006,Dec,Proximity,Software,Unknown,,Unknown,-
+27,Apple,2008,Apr,P.A. Semi,Semiconductors,Unknown,278000000.0,Unknown,-
+28,Apple,2009,Jul,Placebase,Maps,Unknown,,Unknown,-
+29,Apple,2009,Dec,Lala.com,Music streaming,Unknown,17000000.0,Unknown,-
+30,Apple,2010,Jan,Quattro Wireless,Mobile advertising,Unknown,275000000.0,Unknown,-
+31,Apple,2010,Apr,Intrinsity,Semiconductors,Unknown,121000000.0,Unknown,-
+32,Apple,2010,Apr,Siri,Voice control software,Unknown,,Unknown,-
+33,Apple,2010,May,Gipsy Moth Studios,Application Regionalization Firm,Unknown,12000000.0,Unknown,-
+34,Apple,2010,Jul,Poly9,Web-based mapping,Unknown,,Unknown,-
+35,Apple,2010,Sep,Polar Rose,Facial recognition,Unknown,29000000.0,Unknown,-
+36,Apple,2010,Sep,IMSense,High-dynamic-range (HDR) photography,Unknown,,Unknown,-
+37,Apple,2011,Aug,C3 Technologies,3D mapping,Unknown,267000000.0,Unknown,-
+38,Apple,2011,Dec,Anobit,Flash memory,Unknown,500000000.0,Unknown,-
+39,Apple,2012,Feb,Chomp,App search engine,Unknown,50000000.0,Unknown,-
+40,Apple,2012,Jun,Redmatica,Audio,Unknown,,Unknown,-
+41,Apple,2012,Jul,AuthenTec,PC and mobile security products,Unknown,356000000.0,Unknown,-
+42,Apple,2012,Sep,Particle,HTML5 Web app firm,Unknown,,Unknown,-
+43,Apple,2013,-,Novauris Technologies,Speech recognition,Unknown,,Unknown,-
+44,Apple,2013,-,OttoCat,Search engine,Unknown,,Unknown,-
+45,Apple,2013,Mar,WiFiSlam,Indoor location,Unknown,20000000.0,Unknown,-
+46,Apple,2013,Jul,Locationary,Maps,Unknown,,Unknown,-
+47,Apple,2013,Jul,HopStop.com,Maps,Unknown,,Unknown,-
+48,Apple,2013,Aug,Passif Semiconductor,Semiconductors,Unknown,,Unknown,-
+49,Apple,2013,Aug,Matcha,Media discovery app,Unknown,,Unknown,-
+50,Apple,2013,Aug,Embark,Maps,Unknown,,Unknown,-
+51,Apple,2013,Aug,AlgoTrim,Mobile data compression[citation needed],Unknown,,Unknown,-
+52,Apple,2013,Oct,Cue,Personal assistant,Unknown,50000000.0,Unknown,-
+53,Apple,2013,Nov,PrimeSense,Structured-light 3D scanners,Unknown,360000000.0,Unknown,-
+54,Apple,2013,Dec,Topsy,Analytics,Unknown,200000000.0,Unknown,-
+55,Apple,2013,Dec,BroadMap,Maps,Unknown,,Unknown,-
+56,Apple,2013,Dec,Catch.com,Software,Unknown,,Unknown,-
+57,Apple,2013,Dec,Acunu,Database analytics,Unknown,,Unknown,-
+58,Apple,2014,Jan,SnappyLabs,Photography software,Unknown,,Unknown,-
+59,Apple,2014,Feb,Burstly,Software testing,Unknown,,Unknown,-
+60,Apple,2014,May,LuxVue Technology,microLED displays,Unknown,,Unknown,-
+61,Apple,2014,Jun,Spotsetter,Social search engine,Unknown,,Unknown,-
+62,Apple,2014,Jun,Swell,Music streaming,Unknown,30000000.0,Unknown,-
+63,Apple,2014,Jun,BookLamp,Book analytics,Unknown,,Unknown,-
+64,Apple,2014,Aug,Beats Electronics,"Headphones, music streaming (Beats Music)",Unknown,,Unknown,-
+65,Apple,2014,Sep,Prss,Digital magazine,Unknown,,Unknown,-
+66,Apple,2014,-,Dryft,On-Screen Keyboard,Unknown,,Unknown,-
+67,Apple,2015,Jan,Camel Audio,Audio plug-ins and sound libraries,Unknown,,Unknown,-
+68,Apple,2015,Jan,Semetric,Music analytics,Unknown,50000000.0,Unknown,-
+69,Apple,2015,Mar,FoundationDB,Database,Unknown,,Unknown,-
+70,Apple,2015,Apr,LinX,Camera,Unknown,20000000.0,Unknown,-
+71,Apple,2015,Apr,Coherent Navigation,GPS,Unknown,,Unknown,-
+72,Apple,2015,May,Metaio,Augmented reality,Unknown,,Unknown,-
+73,Apple,2015,Sep,Mapsense,Mapping visualization and data collection,Unknown,27500000.0,Unknown,-
+74,Apple,2015,Sep,VocalIQ,Speech technology,Unknown,,Unknown,-
+75,Apple,2015,Sep,Perceptio,"Machine learning, Image recognition",Unknown,,Unknown,-
+76,Apple,2015,Nov,Faceshift,Realtime Motion Capture,Unknown,,Unknown,-
+77,Apple,2016,Jan,Emotient,Emotion recognition,Unknown,,Unknown,-
+78,Apple,2016,Jan,LearnSprout,Education technology,Unknown,,Unknown,-
+79,Apple,2016,Jan,Flyby Media,Augmented reality,Unknown,,Unknown,-
+80,Apple,2016,Feb,LegbaCore,Platform security,Unknown,,Unknown,-
+81,Apple,2016,Aug,Turi,Machine learning,Unknown,200000000.0,Unknown,-
+82,Apple,2016,Aug,Gliimpse,Personal health info collection company,Unknown,,Unknown,-
+83,Apple,2016,Sep,Tuplejump,Machine learning,Unknown,,Unknown,-
+84,Apple,2016,Dec,Indoor.io,Indoor mapping and navigation,Unknown,,Unknown,-
+85,Apple,2017,Mar,Workflow,Automation and scripting app,Unknown,,Unknown,-
+86,Apple,2017,May,Beddit,Sleep tracking hardware,Unknown,,Unknown,-
+87,Apple,2017,May,Lattice Data,Artificial intelligence,Unknown,200000000.0,Unknown,-
+88,Apple,2017,Jun,SensoMotoric Instruments,Eye tracking hardware and software,Unknown,,Unknown,-
+89,Apple,2017,Sep,Vrvana,Augmented reality head-mounted display,Unknown,30000000.0,Unknown,-
+90,Apple,2017,Sep,Regaind,Computer vision,Unknown,,Unknown,-
+91,Apple,2017,Oct,init.ai,Messaging assistant,Unknown,,Unknown,-
+92,Apple,2017,Oct,PowerbyProxi,Wireless charging,Unknown,,Unknown,-
+93,Apple,2017,Nov,InVisage Technologies,Quantum dot-based image sensors,Unknown,,Unknown,-
+94,Apple,2017,Dec,Pop Up Archive,tools for searching digital spoken words,Unknown,,Unknown,-
+95,Apple,2017,Dec,Spektral,"Computer vision, real-time editing",Unknown,30000000.0,Unknown,-
+96,Apple,2018,-,Laserlike,Machine learning,Unknown,,Unknown,-
+97,Apple,2018,-,Silk Labs,"Artificial Intelligence, home monitoring",Unknown,,Unknown,-
+98,Apple,2018,-,Tueo Health,Asthma monitoring,Unknown,,Unknown,-
+99,Apple,2017,Dec,Silicon Valley Data Science,"Data science, data engineering, analytics",Unknown,,Unknown,-
+100,Apple,2018,Jan,Buddybuild,"Continuous integration, debugging, and testing for mobile apps.",Unknown,,Unknown,-
+101,Apple,2018,Mar,Texture,Digital magazine subscription service,Unknown,,Unknown,-
+102,Apple,2018,Aug,Akonia Holographics,Lenses for augmented reality glasses,Unknown,,Unknown,-
+103,Apple,2018,Sep,Shazam,Music and Image recognition,Unknown,400000000.0,Unknown,-
+104,Apple,2018,Oct,Dialog Semiconductor (portions),Chip development,Unknown,600000000.0,Unknown,-
+105,Apple,2018,Oct,Asaii,Music analytics,Unknown,,Unknown,-
+106,Apple,2018,Dec,Platoon,Artist development,Unknown,,Unknown,-
+107,Apple,2019,Feb,PullString,Speech technology,Unknown,,Unknown,-
+108,Apple,2019,Mar,Stamplay,Backend workflow development,Unknown,5600000.0,Unknown,-
+109,Apple,2019,Jun,Drive.ai,Autonomous vehicles,Unknown,,Unknown,-
+110,Apple,2019,Jul,Intel's smartphone modem business,Smartphone modems,Unknown,,Unknown,-
+111,Apple,2019,Oct,IKinema,Motion capture,Unknown,,Unknown,-
+112,Apple,2019,Dec,Spectral Edge,Low-light photography,Unknown,,Unknown,-
+113,Apple,2020,Jan,Xnor.ai,"Edge computing, artificial intelligence",Unknown,200000000.0,Unknown,-
+114,Apple,2020,-,Scout FM,Podcast A.I.,Unknown,,Unknown,-
+115,Apple,2020,Mar,Dark Sky,Weather forecasting and app,Unknown,,Unknown,-
+116,Apple,2020,Apr,Voysis,Artificial intelligence/voice assistant,Unknown,,Unknown,-
+117,Apple,2020,May,NextVR,Virtual reality events,Unknown,100000000.0,Unknown,-
+118,Apple,2020,Jun,Fleetsmith,Mobile device management,Unknown,,Unknown,-
+119,Apple,2020,Jul,Mobeewave,Payments startup,Unknown,100000000.0,Unknown,-
+120,Apple,2020,Aug,Camerai,AR,Unknown,,Unknown,-
+121,Apple,2020,Aug,Spaces,VR startup,Unknown,,Unknown,-
+122,Apple,2021,Jan,Curious AI,Core AI startup,Unknown,,Unknown,-
+123,Apple,2021,Aug,Primephonic,classical music streaming service,Unknown,,Unknown,-
+124,Twitter,2008,Jul,Summize,Social search,United States,,Unknown,-
+125,Twitter,2008,Nov,Values of n,Social software development,Unknown,,Unknown,-
+126,Twitter,2009,Dec,Mixer labs,Location information engine,Unknown,5170000.0,Unknown,-
+127,Twitter,2010,Apr,Atebits,Tweetie,United States,,Mobile Twitter app (iOS),-
+128,Twitter,2010,Apr,Cloudhopper,Mobile messaging,Unknown,,Unknown,-
+129,Twitter,2010,Jun,Smallthought Systems,Databases and analytics,Unknown,,Analytics tools,-
+130,Twitter,2010,Dec,Fluther,Q&A service,Unknown,,Unknown,-
+131,Twitter,2011,May,TweetDeck,Web and desktop client,United States,40000000.0,Unknown,-
+132,Twitter,2011,Jun,AdGrok,Advertising,Unknown,,Unknown,-
+133,Twitter,2011,Jul,BackType,Social analytics,Unknown,,Unknown,-
+134,Twitter,2011,Aug,Bagcheck,Social sharing and discovery,Unknown,,Unknown,-
+135,Twitter,2011,Sep,Julpan,Real-time social search engine,Unknown,,Unknown,-
+136,Twitter,2011,Nov,Whisper Systems,Mobile privacy and security,Unknown,,Unknown,-
+137,Twitter,2012,Jan,Summify,Social news,Unknown,,Unknown,-
+138,Twitter,2012,Jan,Dasient,Internet security,Unknown,,Revenue team,-
+139,Twitter,2012,Mar,Posterous,Blogging platform,Unknown,,Unknown,-
+140,Twitter,2012,Apr,Hotspots.io,Social media intelligence,United States,,Revenue engineering team,-
+141,Twitter,2012,May,RestEngine,Personalized email marketing,United States,,Unknown,-
+142,Twitter,2012,Jun,Nclud,Boutique design agency,Unknown,,Unknown,-
+143,Twitter,2012,Aug,Clutch.IO,A/B tester,Unknown,,Design,-
+144,Twitter,2012,Oct,Vine,Video sharing service,Unknown,30000000.0,Unknown,-
+145,Twitter,2012,Oct,Cabana,Mobile app building software,Unknown,,Unknown,-
+146,Twitter,2013,Jan,Crashlytics,Crash reporting,Unknown,100000000.0,Unknown,-
+147,Twitter,2013,Feb,Bluefin Labs,Social TV analytics,United States,80000000.0,Unknown,-
+148,Twitter,2012,Nov,We Are Hunted,Music service,Unknown,,Unknown,-
+149,Twitter,2013,May,Ubalo,Large-scale computing,Unknown,,Unknown,-
+150,Twitter,2013,May,Lucky Sort,Big Data visualization,Unknown,,Unknown,-
+151,Twitter,2013,Jun,Spindle Labs,Local discovery,United States,,Unknown,-
+152,Twitter,2013,Aug,Locomatix,-,United States,,Unknown,-
+153,Twitter,2013,Aug,Marakana,Training services,Unknown,,Unknown,-
+154,Twitter,2013,Aug,Trendrr,Advertising solutions,Unknown,,Unknown,-
+155,Twitter,2013,Sep,MoPub,Advertising solutions,Unknown,350000000.0,Unknown,-
+156,Twitter,2014,Mar,Mesagraph,Social TV,Unknown,,Unknown,-
+157,Twitter,2014,Mar,SecondSync,Social TV,United Kingdom,,Unknown,-
+158,Twitter,2014,Apr,Cover,Android lockscreen app,Unknown,,Unknown,-
+159,Twitter,2014,Apr,Gnip,Data reseller,Unknown,134000000.0,Unknown,-
+160,Twitter,2014,Jun,Namo Media,Native mobile advertising,Unknown,50000000.0,MoPub,-
+161,Twitter,2014,Jun,TapCommerce,Mobile app install ads,Unknown,100000000.0,Unknown,-
+162,Twitter,2014,Jun,SnappyTV,Live clipping service,Unknown,,Unknown,-
+163,Twitter,2014,Jul,CardSpring,Payment application platform,Unknown,,Commerce,-
+164,Twitter,2014,Jul,Madbits,Deep learning,United States,,Twitter Cortex,-
+165,Twitter,2014,Aug,Mitro,Password security,Unknown,,Unknown,-
+166,Twitter,2014,Oct,Twitpic,Photo-sharing website,Unknown,,Unknown,-
+167,Twitter,2015,Jan,ZipDial,Mobile marketing and analytics,Unknown,,Unknown,-
+168,Twitter,2015,Feb,Niche,Advertising and software,Unknown,,Unknown,-
+169,Twitter,2015,Mar,Periscope,Live-video streaming,Unknown,50100000000.0,Unknown,-
+170,Twitter,2015,Apr,TenXer,Collaboration platform,Unknown,50000000.0,Unknown,-
+171,Twitter,2015,Apr,TellApart,Advertising,Unknown,479000000.0,Unknown,-
+172,Twitter,2015,Jun,Whetlab,Machine learning,United States,,Twitter Cortex,-
+173,Twitter,2015,Oct,Fastlane,Deployment services,Unknown,,Unknown,-
+174,Twitter,2015,Oct,ZeroPush,Push notification services,United States,,Unknown,-
+175,Twitter,2016,Apr,Peer,Employee and manager feedback tool,United States,,Unknown,-
+176,Twitter,2016,Jun,Magic Pony Technology,"Advanced video upscaling, compression and enhancement",United Kingdom,150000000.0,Unknown,-
+177,Twitter,2016,Dec,"Yes, Inc",Social apps developer,United States,,Unknown,-
+178,Twitter,2018,Jun,Smyte,Spam & fraud prevention service,United States,65000000.0,Unknown,-
+179,Twitter,2019,Apr,Highly,Highlight sharing application,Unknown,,Unknown,-
+180,Twitter,2019,Jun,Fabula AI,Geometric deep learning & fake-news detection,United Kingdom,,Unknown,-
+181,Twitter,2019,Nov,Aiden.ai,AI-powered digital marketing,United Kingdom,,Unknown,-
+182,Twitter,2020,Feb,Chroma Labs,Visual Stories App,United States,,Unknown,-
+183,Twitter,2020,May,CrossInstall,Programmatic interactive mobile ads at scale,United States,,Unknown,-
+184,Twitter,2020,Dec,Squad,Real-time social video,United States,,Unknown,-
+185,Twitter,2021,Jan,Breaker,Social podcasting,United States,,Twitter Spaces,-
+186,Twitter,2021,Jan,Ueno,Creative agency,Unknown,,Unknown,-
+187,Twitter,2021,Jan,DriveScale,Storage Technology,United States,,Unknown,-
+188,Twitter,2021,Jan,Revue,Newsletter platform,Unknown,,Unknown,-
+189,Amazon,1998,Apr,Bookpages,-,Unknown,,Unknown,Amazon UK
+190,Amazon,1998,Apr,Telebook,-,Unknown,55000000.0,Unknown,Amazon Germany
+191,Amazon,1998,Apr,IMDb,-,Unknown,55000000.0,Unknown,IMDb
+192,Amazon,1998,Aug,Junglee,-,Unknown,250000000.0,Unknown,-
+193,Amazon,1998,Aug,PlanetAll,-,Unknown,280000000.0,Unknown,-
+194,Amazon,1999,Apr,LiveBid.com,-,Unknown,300000000.0,Unknown,-
+195,Amazon,1999,Apr,Accept.com,-,Unknown,101700000.0,Unknown,-
+196,Amazon,1999,Apr,Alexa Internet,-,Unknown,250000000.0,Unknown,Alexa Internet
+197,Amazon,1999,Apr,e-Niche Incorporated,-,Unknown,,Unknown,-
+198,Amazon,1999,Oct,Convergence Corporation,-,Unknown,23000000.0,Unknown,-
+199,Amazon,1999,Nov,Tool Crib of the North (Online and Catalog Sales Division),-,Unknown,,Unknown,-
+200,Amazon,1999,Nov,Back to Basics Toys,-,Unknown,,Unknown,-
+201,Amazon,1999,Dec,Leep Technology Inc.,-,Unknown,,Unknown,-
+202,Amazon,1999,-,MindCorps Incorporated,-,Unknown,,Unknown,-
+203,Amazon,2001,Dec,Egghead Software,-,Unknown,6100000.0,Unknown,-
+204,Amazon,2001,Dec,OurHouse.com,-,Unknown,,Unknown,-
+205,Amazon,2004,Aug,Joyo.com,-,Unknown,75000000.0,Unknown,Amazon China
+206,Amazon,2005,Apr,BookSurge,-,Unknown,,Unknown,CreateSpace
+207,Amazon,2005,Apr,Mobipocket,-,Unknown,,Unknown,Mobipocket
+208,Amazon,2005,Jul,CustomFlix,-,Unknown,,Unknown,CreateSpace
+209,Amazon,2005,-,smallparts.com,-,Unknown,,Unknown,Amazon Business
+210,Amazon,2006,Feb,Shopbop,-,Unknown,,Unknown,Shopbop
+211,Amazon,2006,Oct,TextPayMe,-,Unknown,3000000.0,Unknown,Amazon Payments
+212,Amazon,2007,May,Digital Photography Review,-,Unknown,,Unknown,Digital Photography Review
+213,Amazon,2007,May,Brilliance Audio,-,Unknown,,Unknown,Brilliance Audio
+214,Amazon,2008,Jan,Withoutabox,-,Unknown,,Unknown,-
+215,Amazon,2008,Jan,Audible,-,Unknown,300000000.0,Unknown,Audible
+216,Amazon,2008,Jun,Fabric.com,-,Unknown,,Unknown,Fabric.com
+217,Amazon,2008,Aug,AbeBooks,-,Unknown,,Unknown,AbeBooks
+218,Amazon,2008,Aug,Shelfari,-,Unknown,,Unknown,Goodreads
+219,Amazon,2008,Oct,Reflexive Entertainment,-,Unknown,,Unknown,Reflexive Entertainment
+220,Amazon,2008,Dec,Box Office Mojo,-,Unknown,,Unknown,Box Office Mojo
+221,Amazon,2009,Apr,Lexcycle,-,Unknown,,Unknown,Amazon Kindle
+222,Amazon,2009,Jun,SnapTell,-,Unknown,,Unknown,-
+223,Amazon,2009,Nov,Zappos,-,Unknown,1200000000.0,Unknown,Zappos
+224,Amazon,2010,Feb,Touchco,-,Unknown,,Unknown,Amazon Kindle
+225,Amazon,2010,Jul,Woot,-,Unknown,110000000.0,Unknown,Woot
+226,Amazon,2010,Sep,Amie Street,-,Unknown,,Unknown,Songza
+227,Amazon,2010,Oct,BuyVIP,-,Unknown,100000000.0,Unknown,BuyVIP
+228,Amazon,2010,Nov,Quidsi,-,Unknown,545000000.0,Unknown,-
+229,Amazon,2010,Nov,Toby Press,-,Unknown,,Unknown,-
+230,Amazon,2011,Jan,LoveFilm,-,Unknown,312000000.0,Unknown,Amazon Prime Video
+231,Amazon,2011,Jul,The Book Depository,-,Unknown,,Unknown,Book Depository
+232,Amazon,2011,Jul,Pushbutton,-,Unknown,,Unknown,-
+233,Amazon,2011,Sep,Yap,-,Unknown,,Unknown,Amazon Echo
+234,Amazon,2011,Sep,Double Helix Games,-,Unknown,,Unknown,Double Helix Games
+235,Amazon,2012,Feb,Teachstreet,-,Unknown,,Unknown,-
+236,Amazon,2012,Mar,Kiva Systems,-,Unknown,775000000.0,Unknown,Amazon Robotics
+237,Amazon,2012,Apr,Evi,-,Unknown,26000000.0,Unknown,Amazon Echo
+238,Amazon,2012,Apr,Avalon Books,-,Unknown,,Unknown,Amazon Publishing
+239,Amazon,2012,Jul,UpNext,-,Unknown,,Unknown,UpNext
+240,Amazon,2013,Jan,IVONA Software,-,Unknown,,Unknown,"Amazon Echo, Amazon Polly"
+241,Amazon,2013,Mar,Goodreads,-,Unknown,,Unknown,Goodreads
+242,Amazon,2013,May,Liquavista,-,Unknown,,Unknown,Amazon Kindle
+243,Amazon,2013,Oct,"TenMarks Education, Inc.",-,Unknown,,Unknown,"TenMarks Education, Inc."
+244,Amazon,2014,Apr,ComiXology,-,Unknown,,Unknown,ComiXology
+245,Amazon,2014,May,Amiato,-,Unknown,,Unknown,Amazon Web Services
+246,Amazon,2014,Aug,Twitch Interactive,-,Unknown,970000000.0,Unknown,Twitch Interactive
+247,Amazon,2014,Aug,Rooftop Media,-,Unknown,,Unknown,Audible
+248,Amazon,2014,Dec,GoodGame,-,Unknown,,Unknown,Twitch Interactive
+249,Amazon,2015,Jan,Annapurna Labs,-,Unknown,350000000.0,Unknown,Annapurna Labs
+250,Amazon,2015,Mar,2lemetry,-,Unknown,,Unknown,Amazon Web Services
+251,Amazon,2015,Apr,Shoefitr,-,Unknown,,Unknown,-
+252,Amazon,2015,Apr,ClusterK,-,Unknown,35000000.0,Unknown,Amazon Web Services
+253,Amazon,2015,Jul,AppThwack,-,Unknown,,Unknown,Amazon Web Services
+254,Amazon,2015,Sep,Elemental Technologies,-,Unknown,500000000.0,Unknown,AWS Elemental
+255,Amazon,2015,Sep,Safaba Translation Systems,-,Unknown,,Unknown,Amazon Web Services
+256,Amazon,2015,Sep,Biba Systems,-,Unknown,,Unknown,Amazon Chime
+257,Amazon,2015,Dec,Orbeus,-,Unknown,,Unknown,Amazon Web Services
+258,Amazon,2016,Jan,Colis Privé,-,Unknown,,Unknown,-
+259,Amazon,2016,Feb,NICE,-,Unknown,,Unknown,Amazon Web Services
+260,Amazon,2016,Feb,Emvantage Payments,-,Unknown,,Unknown,Amazon Web Services
+261,Amazon,2016,Jul,Cloud9 IDE,-,Unknown,,Unknown,Amazon Web Services
+262,Amazon,2016,Aug,"Curse, Inc.",-,Unknown,,Unknown,Curse LLC
+263,Amazon,2016,Oct,Westland,-,Unknown,,Unknown,Westland
+264,Amazon,2016,Nov,Partpic,-,Unknown,,Unknown,-
+265,Amazon,2017,Jan,harvest.ai,-,Unknown,20000000.0,Unknown,Amazon Web Services
+266,Amazon,2017,Mar,Thinkbox Software,-,Unknown,,Unknown,Amazon Web Services
+267,Amazon,2017,Mar,Do.com,-,Unknown,,Unknown,Amazon Web Services
+268,Amazon,2017,Jun,Whole Foods Market,-,Unknown,13700000000.0,Unknown,Whole Foods Market
+269,Amazon,2017,Jul,Souq.com,-,Unknown,580000000.0,Unknown,Souq.com
+270,Amazon,2017,Jul,Graphiq,-,Unknown,50000000.0,Unknown,Amazon Web Services
+271,Amazon,2017,Jul,GameSparks,-,Unknown,10000000.0,Unknown,GameSparks
+272,Amazon,2017,Sep,Wing.ae,-,Unknown,,Unknown,Souq.com
+273,Amazon,2017,Oct,Body Labs,-,Unknown,60000000.0,Unknown,Body Labs
+274,Amazon,2017,Nov,Goo Technologies,-,Unknown,,Unknown,Amazon Sumerian
+275,Amazon,2017,Nov,Dispatch,-,Unknown,,Unknown,Amazon Scout
+276,Amazon,2017,Dec,Blink Home,-,Unknown,90000000.0,Unknown,Blink Home
+277,Amazon,2018,Jan,Sqrrl,-,Unknown,40000000.0,Unknown,Amazon Web Services
+278,Amazon,2018,Feb,Ring,-,Unknown,839000000.0,Unknown,Ring
+279,Amazon,2018,Jun,PillPack,-,Unknown,753000000.0,Unknown,PillPack
+280,Amazon,2018,Aug,Tapzo,-,Unknown,40000000.0,Unknown,Amazon Pay
+281,Amazon,2019,Jan,CloudEndure,-,Unknown,250000000.0,Unknown,Amazon Web Services
+282,Amazon,2019,Jan,TSO Logic,-,Unknown,,Unknown,TSOLogic
+283,Amazon,2019,Feb,Eero,-,Unknown,97000000.0,Unknown,Eero
+284,Amazon,2019,Apr,Canvas Technology,-,Unknown,,Unknown,Amazon Robotics
+285,Amazon,2019,May,Sizmek Ad Server and Sizmek Dynamic Creative Optimization,-,Unknown,,Unknown,-
+286,Amazon,2019,Jun,Bebo,-,Unknown,25000000.0,Unknown,Twitch Interactive
+287,Amazon,2019,Jul,E8 Storage,-,Unknown,,Unknown,Amazon Web Services
+288,Amazon,2019,Sep,IGDB,-,Unknown,,Unknown,Twitch Interactive
+289,Amazon,2019,Sep,INLT,-,Unknown,,Unknown,-
+290,Amazon,2020,Jun,Zoox,-,Unknown,1200000000.0,Unknown,-
+291,Amazon,2020,Dec,Wondery,-,Unknown,,Unknown,Amazon Music
+292,Amazon,2021,Jan,Umbra 3D,-,Unknown,,Unknown,Amazon Robotics
+293,Amazon,2021,May,Dbbest,-,Unknown,,Unknown,-
+294,Amazon,2021,May,Metro-Goldwyn-Mayer,-,Unknown,8450000000.0,Unknown,Metro-Goldwyn-Mayer
+295,Amazon,2021,Jun,Art19,-,Unknown,,Unknown,Amazon Music
+296,Amazon,2021,Jun,Wickr,-,Unknown,,Unknown,Amazon Web Services
+297,Hp,1958,-,F.L. Moseley Company,Plotter,Unknown,,Unknown,-
+298,Hp,1959,-,Boonton Radio,Flight test instrumentation,Unknown,,Unknown,-
+299,Hp,1961,-,Sanborn Company,Medical equipment,Unknown,,Unknown,-
+300,Hp,1962,Nov,Neely Enterprises,Sales/manufacturer's representative,Unknown,,Unknown,-
+301,Hp,1965,-,F&M Scientific Corporation,Analytical chemistry,Unknown,,Unknown,-
+302,Hp,1966,-,"Data Systems, Inc",Information technology,Unknown,,Unknown,-
+303,Hp,1973,Jan,Hupe & Busch,Liquid Chromatography,Unknown,,Unknown,-
+304,Hp,1985,Dec,"Cericor, Inc.",CAD - Logic Design,Unknown,,Unknown,-
+305,Hp,1989,Jan,Eon Systems Inc.,Electronics,Unknown,,Unknown,-
+306,Hp,1989,May,Apollo Computer,Computer manufacturer,Unknown,476000000.0,Unknown,-
+307,Hp,1989,Nov,Certain assets of Optotech Inc.,Disk drive,Unknown,,Unknown,-
+308,Hp,1991,Jan,Applied Optoelectronic Tech,Automatic test equipment,Unknown,,Unknown,-
+309,Hp,1991,Nov,Avantek,Transistor,Unknown,,Unknown,-
+310,Hp,1991,Dec,ABB CADE,Computer software,Unknown,,Unknown,-
+311,Hp,1992,Sep,Colorado Memory Systems,Magnetic tape,Unknown,,Unknown,-
+312,Hp,1992,Sep,French and German units of Leasametric,Company leasing,Unknown,,Unknown,-
+313,Hp,1992,Oct,Computer systems from Texas Instruments,Computer systems,Unknown,,Unknown,-
+314,Hp,1993,-,Ericsson Hewlett Packard Telecom (EHPT) 60% Ericsson and 40% Hewlett-Packard.,Telecoms,Unknown,,Unknown,-
+315,Hp,1993,Apr,Four Pi Systems Corp.,Automatic test equipment,Unknown,,Unknown,-
+317,Hp,1993,Sep,BT&D Technologies,Electronics,Unknown,,Unknown,-
+318,Hp,1993,Oct,EEsof Inc.,Computer software,Unknown,,Unknown,-
+319,Hp,1994,-,Versatest,Automatic test equipment,Unknown,,Unknown,-
+320,Hp,1994,-,Canstar Systems (an Alcatel Canada Wire Inc division),Fibre Channel switch,Unknown,,Unknown,-
+321,Hp,1995,Jun,CaLan Inc.,Automatic test equipment,Unknown,,Unknown,-
+322,Hp,1995,Sep,Convex Computer,Computer manufacturer,Unknown,150000000.0,Unknown,-
+323,Hp,1995,Dec,ElseWare Corp.,Computer programming,Unknown,,Unknown,-
+324,Hp,1996,Feb,SecureWare Internet security division,Computer security,Unknown,,Unknown,-
+325,Hp,1996,Jun,Graphics technology from Parametric Technology Corporation,Graphics hardware,Unknown,9273000.0,Unknown,-
+326,Hp,1996,Jun,Division Inc.,Computer programming,Unknown,6000000.0,Unknown,-
+327,Hp,1996,Jul,DP-Tek Development,Imaging,Unknown,,Unknown,-
+328,Hp,1996,Aug,Trellis Software & Controls,Motion control,Unknown,,Unknown,-
+329,Hp,1997,Mar,Vital Technology Pte Ltd,Investment,Unknown,,Unknown,-
+330,Hp,1997,Apr,VeriFone,Electronic bill payment,Unknown,1180000000.0,Unknown,-
+331,Hp,1997,Jun,PROLIN,Information technology,Unknown,,Unknown,-
+332,Hp,1997,Sep,Internet printing technology from ForeFront Group,Printing,Unknown,2500000.0,Unknown,-
+333,Hp,1997,Nov,Nuview ManageX from Nuview Inc.,Business process management,Unknown,,Unknown,-
+334,Hp,1997,Nov,Optimazation systems,Computer software,Unknown,,Unknown,-
+335,Hp,1998,Jan,Business related assets of Siltek,Information technology,Unknown,,Unknown,-
+336,Hp,1998,Mar,Heartstream,Medical equipment,Unknown,,Unknown,-
+337,Hp,1998,Jun,Computing & Measurement Systems,Computers,Unknown,,Unknown,-
+338,Hp,1998,Oct,Scope Communications Inc.,Cable tester,Unknown,,Unknown,-
+339,Hp,1998,Oct,"Open Skies, Inc.",Computer software,Unknown,,Unknown,-
+340,Hp,1999,May,Printmountain,Printing,Unknown,,Unknown,-
+341,Hp,1999,May,Telegra Corp,Computer software,Unknown,,Unknown,-
+342,Hp,1999,May,Transoft Networks,Storage area network,Unknown,,Unknown,-
+343,Hp,1999,Jun,Dazel Corporation,Computer software,Unknown,,Unknown,-
+344,Hp,1999,Aug,Security Force Software,Computer security,Unknown,,Unknown,-
+345,Hp,1999,Sep,Qosnetics,Information technology,Unknown,,Unknown,-
+346,Hp,2001,Jan,Bluestone Software,Computer software,Unknown,470000000.0,Unknown,-
+347,Hp,2001,Aug,Comdisco Inc.,Information technology,Unknown,610000000.0,Unknown,-
+348,Hp,2001,Aug,Trinagy Inc.,Computer software,Unknown,,Unknown,-
+349,Hp,2001,Sep,StorageApps,Data storage,Unknown,350000000.0,Unknown,-
+350,Hp,2002,Mar,Indigo N.V,Printing service,Unknown,,Unknown,-
+351,Hp,2002,May,Compaq,Personal computer,Unknown,25000000000.0,Unknown,-
+352,Hp,2003,May,Procter & Gamble IT,Information technology,Unknown,3000000000.0,Unknown,-
+353,Hp,2003,Jun,Ericsson IT,Information technology,Unknown,,Unknown,-
+354,Hp,2003,Jul,PipeBeach,Communication software,Unknown,,Unknown,-
+357,Hp,2003,Sep,SelectAccess assets of Baltimore Technologies,Computer security,Unknown,,Unknown,-
+359,Hp,2004,Feb,Consera Software,Computer software,Unknown,,Unknown,-
+362,Hp,2004,Apr,Novadigm Inc.,Computer software,Unknown,,Unknown,-
+363,Hp,2004,May,IT Infrastructure Management LLC(doing business as ManageOne),Information technology consulting,Unknown,,Unknown,-
+364,Hp,2004,May,CEC Europe Service Management,Information technology consulting,Unknown,,Unknown,-
+365,Hp,2004,Jun,Networking technology from Riverstone Networks,Computer networking,Unknown,,Unknown,-
+366,Hp,2004,Oct,Synstar,Information technology,Unknown,,Unknown,-
+367,Hp,2005,Jan,IT division of West LB AG,Information technology,Unknown,,Unknown,-
+368,Hp,2005,Apr,Snapfish,Photo sharing,Unknown,,Unknown,-
+372,Hp,2005,Nov,Scitex Vision,Printing service,Unknown,230000000.0,Unknown,-
+375,Hp,2005,Dec,Peregrine Systems,Computer software,Unknown,425000000.0,Unknown,-
+378,Hp,2006,Jun,The Technology Partners,Information technology consulting,Unknown,,Unknown,-
+379,Hp,2006,Oct,VoodooPC,Computer manufacturer,Unknown,,Unknown,-
+380,Hp,2006,Nov,Mercury Interactive,Computer software,Unknown,4500000000.0,Unknown,-
+388,Hp,2007,Jul,Opsware,Computer software,Unknown,1600000000.0,Unknown,-
+392,Hp,2008,Feb,EYP Mission Critical Facilities Inc.,Information technology consulting,Unknown,,Unknown,-
+393,Hp,2008,Mar,NUR Macroprinters Ltd,Printer,Unknown,457076000.0,Unknown,-
+394,Hp,2008,Mar,Exstream Software,Computer software,Unknown,371000000.0,Unknown,-
+397,Hp,2008,Aug,Electronic Data Systems,Information technology consulting,Unknown,13900000000.0,Unknown,-
+399,Hp,2009,Aug,"IBRIX, Inc.",Computer software,Unknown,,Unknown,-
+400,Hp,2010,Apr,3Com,Computer networking,Unknown,2700000000.0,Unknown,-
+401,Hp,2010,Jun,Melodeo,Computer software,Unknown,30000000.0,Unknown,-
+402,Hp,2010,Jun,Phoenix Technologies,Computer software,Unknown,12000000.0,Unknown,-
+403,Hp,2010,Jul,"Palm, Inc.",Smartphone manufacturer,Unknown,1200000000.0,Unknown,-
+404,Hp,2010,Aug,Stratavia,Computer software,Unknown,,Unknown,-
+405,Hp,2010,Sep,3PAR,Data Storage,Unknown,2350000000.0,Unknown,-
+406,Hp,2010,Sep,Fortify Software,Computer software,Unknown,,Unknown,-
+407,Hp,2010,Oct,ArcSight,Corporate computer security management,Unknown,1500000000.0,Unknown,-
+408,Hp,2011,Mar,"Vertica Systems, Inc.",Enterprise database software,Unknown,350000000.0,Unknown,-
+409,Hp,2011,Oct,Autonomy Corporation,Information management,Unknown,11000000000.0,Unknown,-
+410,Hp,2011,Dec,Hiflex,Information management,Unknown,,Unknown,-
+411,Hp,2013,Feb,Memlane,Information technology,Unknown,,Unknown,-
+412,Hp,2014,May,Shunra,Computer networking software,Unknown,,Unknown,-
+413,Hp,2014,Sep,Eucalyptus,Cloud computing software,Unknown,,Unknown,-
+414,Hp,2015,May,Voltage Security,Cloud security software,Unknown,,Unknown,-
+415,Hp,2015,Feb,Aruba Networks,Mobile networking,Unknown,,Unknown,-
+416,Hp,2015,May,ConteXtream,Networking software,Unknown,,Unknown,-
+417,Hp,2016,Feb,Trilead,Data protection software,Unknown,,Unknown,-
+418,Hp,2016,May,RASA Networks,Network Performance and Analytics software,Unknown,,Unknown,-
+419,Hp,2016,Aug,SGI,Computer hardware,Unknown,275000000.0,Unknown,-
+421,Hp,2017,May,SimpliVity,Hyperconverged Infrastructure,Unknown,650000000.0,Unknown,-
+422,Hp,2017,Jan,Cloud Cruiser,Cloud Cost Management and Optimization,Unknown,,Unknown,-
+424,Hp,2021,Feb,HyperX,Computer peripherals,Unknown,425000000.0,Unknown,-
+425,Hp,2021,Oct,Teradici,Remote desktop software,Unknown,,Unknown,-
+426,Google,2001,Feb,Dejavue,Usenet,Unknown,,Unknown,Google Groups
+427,Google,2001,Sep,Outride,Web search engine,Unknown,,Unknown,Google Personalized Search
+428,Google,2003,Feb,Pyra Labs,Weblog software,Unknown,,Unknown,Blogger
+429,Google,2003,Apr,Neotonic Software,Customer relationship management,Unknown,,Unknown,"Google Groups, Gmail"
+430,Google,2003,Apr,Applied Semantics,Online advertising,Unknown,102000000.0,Unknown,"AdSense, AdWords"
+431,Google,2003,Sep,Kaltix,Web search engine,Unknown,,Unknown,iGoogle
+432,Google,2003,Oct,Sprinks,Online advertising,Unknown,,Unknown,"AdSense, AdWords"
+433,Google,2003,Oct,Genius Labs,Blogging,Unknown,,Unknown,Blogger
+434,Google,2004,May,Ignite Logic,HTML editor,Unknown,,Unknown,Google Sites
+435,Google,2004,Jul,Picasa,Image organizer,Unknown,,Unknown,"Picasa, Blogger"
+436,Google,2004,Sep,ZipDash,Traffic analysis,Unknown,,Unknown,Google Maps
+437,Google,2004,Oct,Where2,Map analysis,Unknown,,Unknown,Google Maps
+438,Google,2004,Oct,Keyhole,Map analysis,Unknown,,Unknown,"Google Maps, Google Earth"
+439,Google,2005,Mar,Urchin Software Corporation,Web analytics,Unknown,,Unknown,Google Analytics
+440,Google,2005,May,Dodgeball,Social networking service,Unknown,,Unknown,Google Latitude
+441,Google,2005,Jul,Akwan Information Technologies,Search engines,Unknown,,Unknown,Internet backbone
+442,Google,2005,Jul,Reqwireless,Mobile browser,Unknown,,Unknown,Google Mobile
+443,Google,2005,Aug,Android,Mobile operating system,Unknown,50000000.0,Unknown,Android
+444,Google,2005,Nov,Skia,Graphics library,Unknown,,Unknown,Skia
+445,Google,2005,Dec,Phatbits,Widget engine,Unknown,,Unknown,Google Desktop
+446,Google,2005,Dec,allPAY,Mobile software,Unknown,,Unknown,Google Mobile
+447,Google,2005,Dec,bruNET,Mobile software,Unknown,,Unknown,Google Mobile
+448,Google,2006,Jan,dMarc Broadcasting,Advertising,Unknown,102000000.0,Unknown,AdSense
+449,Google,2006,Feb,Measure Map,Weblog software,Unknown,,Unknown,Google Analytics
+450,Google,2006,Mar,Upstartle,Word processor,Unknown,,Unknown,Google Docs
+451,Google,2006,Mar,@Last Software,3D modeling software,Unknown,,Unknown,Google Sketchup
+452,Google,2006,Apr,Orion,Web search engine,Unknown,,Unknown,Google Search
+453,Google,2006,Jun,2Web Technologies,Online spreadsheets,Unknown,,Unknown,Google Spreadsheet
+454,Google,2006,Aug,Neven Vision Germany,Computer vision,Unknown,,Unknown,"Picasa, Google Goggles"
+455,Google,2006,Oct,YouTube,Video sharing,Unknown,,Unknown,YouTube
+456,Google,2006,Oct,JotSpot,Web application,Unknown,,Unknown,Google Sites
+457,Google,2006,Dec,Endoxon,Mapping,Unknown,28000000.0,Unknown,Google Maps
+458,Google,2007,Feb,Adscape,In-game advertising,Unknown,23000000.0,Unknown,AdSense
+459,Google,2007,Mar,Trendalyzer,Statistical software,Unknown,,Unknown,Google Analytics
+460,Google,2007,May,Crusix,Social networking service,Unknown,,Unknown,YouTube
+461,Google,2007,Apr,Tonic Systems,Presentation program,Unknown,,Unknown,Google Docs
+462,Google,2007,Apr,Marratech,Videoconferencing,Unknown,15000000.0,Unknown,"Google Talk, Google Hangouts"
+463,Google,2007,Apr,DoubleClick,Online advertising,Unknown,,Unknown,AdSense
+464,Google,2007,May,GreenBorder,Computer security,Unknown,,Unknown,Google Chrome
+465,Google,2007,Jun,Panoramio,Photo sharing,Unknown,,Unknown,Panoramio
+466,Google,2007,Jun,FeedBurner,Web feed,Unknown,100000000.0,Unknown,FeedBurner
+467,Google,2007,Jun,PeakStream,Parallel processing,Unknown,,Unknown,Android
+468,Google,2007,Jun,Zenter,Presentation program,Unknown,,Unknown,Google Docs
+469,Google,2007,Jul,GrandCentral,Voice over IP,Unknown,45000000.0,Unknown,Google Voice
+470,Google,2007,Jul,ImageAmerica,Aerial photography,Unknown,,Unknown,Google Maps
+471,Google,2007,Jul,Postini,Communications security,Unknown,625000000.0,Unknown,Gmail
+472,Google,2007,Sep,Zingku,Social networking service,Unknown,,Unknown,Google Mobile
+473,Google,2007,Oct,Jaiku,Microblogging,Unknown,,Unknown,Google Mobile
+474,Google,2008,Jul,Omnisio,Online video,Unknown,15000000.0,Unknown,YouTube
+475,Google,2008,Sep,TNC,Weblog software,Unknown,,Unknown,Blogger
+476,Google,2009,Aug,On2,Video compression,Unknown,133000000.0,Unknown,"WebM, YouTube"
+477,Google,2009,Sep,reCAPTCHA,Security,Unknown,,Unknown,"Google Books, reCAPTCHA"
+478,Google,2009,Nov,AdMob,Mobile advertising,Unknown,,Unknown,"DoubleClick, Invite Media"
+479,Google,2009,Nov,Gizmo5,Voice over IP,Unknown,30000000.0,Unknown,"Google Talk, Google Hangouts"
+480,Google,2009,Nov,Teracent,Online advertising,Unknown,,Unknown,AdSense
+481,Google,2009,Dec,AppJet,Collaborative real-time editor,Unknown,,Unknown,"Google Wave, Google Docs"
+482,Google,2010,Feb,Aardvark,Social search,Unknown,50000000.0,Unknown,Aardvark
+483,Google,2010,Feb,reMail,Email search,Unknown,,Unknown,Gmail
+484,Google,2010,Mar,Picnik,Photo editing,Unknown,,Unknown,Picasa
+485,Google,2010,Mar,DocVerse,Microsoft Office files sharing site,Unknown,25000000.0,Unknown,Google Docs
+486,Google,2010,Apr,Episodic,Online video platform start-up,Unknown,,Unknown,YouTube
+487,Google,2010,Apr,Plink,Visual search engine,Unknown,,Unknown,Google Goggles
+488,Google,2010,Apr,Agnilux,Server CPUs,Unknown,,Unknown,Android
+489,Google,2010,Apr,LabPixies,Gadgets,Unknown,,Unknown,"iGoogle, Android"
+490,Google,2010,Apr,BumpTop,Desktop environment,Unknown,30000000.0,Unknown,Android
+491,Google,2010,May,Global IP Solutions,Video and audio compression,Unknown,68200000.0,Unknown,WebRTC
+492,Google,2010,May,Simplify Media,Music streaming,Unknown,,Unknown,Android
+493,Google,2010,May,Ruba.com,Travel,Unknown,,Unknown,iGoogle
+494,Google,2010,Jun,Invite Media,Advertising,Unknown,81000000.0,Unknown,DoubleClick
+495,Google,2010,Jul,Metaweb,Semantic search,Unknown,,Unknown,Google Search
+496,Google,2010,Aug,Zetawire,"Mobile payment, NFC",Unknown,,Unknown,"Android, Google Wallet, Google Checkout"
+497,Google,2010,Aug,Instantiations,Java/Eclipse/AJAX developer tools,Unknown,,Unknown,Google Web Toolkit
+498,Google,2010,Aug,Slide.com,Social gaming,Unknown,228000000.0,Unknown,"Google+, Orkut, Google Play"
+499,Google,2010,Aug,Jambool,Social Gold payment,Unknown,70000000.0,Unknown,"Google+, Orkut"
+500,Google,2010,Aug,Like.com,Visual search engine,Unknown,100000000.0,Unknown,Google Shopping
+501,Google,2010,Aug,Angstro,Social networking service,Unknown,,Unknown,"Google, Google Alert"
+502,Google,2010,Aug,SocialDeck,Social gaming,Unknown,,Unknown,"Google, Google+"
+503,Google,2010,Sep,Quiksee,Online video,Unknown,10000000.0,Unknown,Google Maps
+504,Google,2010,Sep,Plannr,Schedule management,Unknown,,Unknown,Google+
+505,Google,2010,Oct,BlindType,Touch typing,Unknown,,Unknown,Android
+506,Google,2010,Dec,Phonetic Arts,Speech synthesis,Unknown,,Unknown,"Google Voice, Google Translate"
+507,Google,2010,Dec,Widevine Technologies,DRM,Unknown,,Unknown,Google TV
+508,Google,2011,Jan,eBook Technologies,E-book,Unknown,,Unknown,Google Books
+509,Google,2011,Jan,SayNow,Voice recognition,Unknown,,Unknown,Google Voice
+510,Google,2011,Mar,Zynamics,Security,Unknown,,Unknown,Project Zero
+511,Google,2011,Mar,BeatThatQuote.com,Price comparison service,Unknown,65000000.0,Unknown,Google Shopping
+512,Google,2011,Mar,Next New Networks,Online video,Unknown,,Unknown,YouTube
+513,Google,2011,Mar,Green Parrot Pictures,Digital video,Unknown,,Unknown,YouTube
+514,Google,2011,Apr,PushLife,Service provider,Unknown,25000000.0,Unknown,Google Play
+515,Google,2011,Apr,ITA Software,Travel technology,Unknown,676000000.0,Unknown,Google Flights
+516,Google,2011,Apr,TalkBin,Mobile software,Unknown,,Unknown,Android
+517,Google,2011,May,Sparkbuy,Product search,Unknown,,Unknown,Google Shopping
+518,Google,2011,Jun,PostRank,Social media analytics service,Unknown,,Unknown,Google+ Google Analytics
+519,Google,2011,Jun,Admeld,Online advertising,Unknown,400000000.0,Unknown,"DoubleClick, Invite Media"
+520,Google,2011,Jun,SageTV,Media center,Unknown,,Unknown,"Google TV, Google Fiber, Android TV"
+521,Google,2011,Jul,Punchd,Loyalty program,Unknown,,Unknown,Google Offers
+522,Google,2011,Jul,Fridge,Social groups,Unknown,,Unknown,Google+
+523,Google,2011,Jul,PittPatt,Facial recognition system,Unknown,,Unknown,Android
+524,Google,2011,Aug,Dealmap,One deal a day service,Unknown,,Unknown,Google Offers
+525,Google,2011,Aug,Motorola Mobility,Mobile device manufacturer,Unknown,,Unknown,"Android, Google TV, Android TV, Patent portfolio"
+526,Google,2011,Sep,Zave Networks,Digital coupons,Unknown,,Unknown,Google Offers
+527,Google,2011,Sep,Zagat,Restaurant reviews,Unknown,151000000.0,Unknown,"Google Places, Google Maps"
+528,Google,2011,Sep,DailyDeal,One deal a day service,Unknown,114000000.0,Unknown,Google Offers
+529,Google,2011,Oct,SocialGrapple,Social media analytics service,Unknown,,Unknown,Google+ Google Analytics
+530,Google,2011,Nov,Apture,Instantaneous search,Unknown,,Unknown,Google Search
+531,Google,2011,Nov,Katango,Social circle organization,Unknown,,Unknown,Google+
+532,Google,2011,Dec,RightsFlow,Music rights management,Unknown,,Unknown,YouTube
+533,Google,2011,Dec,Clever Sense,Local recommendations app,Unknown,,Unknown,Google Maps
+534,Google,2012,Mar,Milk,Software company,Unknown,,Unknown,Google+
+535,Google,2012,Apr,TxVia,Online payments,Unknown,,Unknown,"Google Wallet, Google Checkout"
+536,Google,2012,Jun,Meebo,Social networking,Unknown,100000000.0,Unknown,Google+
+537,Google,2012,Jun,Quickoffice,Mobile office suite,Unknown,,Unknown,Google Docs
+538,Google,2012,Jul,Sparrow,Mobile apps,Unknown,25000000.0,Unknown,Gmail
+539,Google,2012,-,WIMM Labs,Android-powered smartwatches,Unknown,,Unknown,Android Wear
+540,Google,2012,Aug,Wildfire Interactive,Social media marketing,Unknown,450000000.0,Unknown,"Google, Google+"
+541,Google,2012,Sep,VirusTotal.com,Security,Unknown,,Unknown,Chronicle
+542,Google,2012,Sep,Nik Software,Photography,Unknown,,Unknown,"Google, Android"
+543,Google,2012,Oct,Viewdle,Facial recognition,Unknown,45000000.0,Unknown,Android
+544,Google,2012,Nov,Incentive Targeting,Digital coupons,Unknown,,Unknown,Google Offers
+545,Google,2012,Nov,BufferBox,Package delivery,Unknown,17000000.0,Unknown,"Google Shopping, Android"
+546,Google,2013,Feb,Channel Intelligence,Product ecommerce,Unknown,125000000.0,Unknown,Google Shopping
+547,Google,2013,Mar,DNNresearch,Deep Neural Networks,Unknown,44000000.0,Unknown,"Google, X"
+548,Google,2013,Mar,Talaria Technologies,Cloud computing,Unknown,,Unknown,Google Cloud
+549,Google,2013,Apr,Behavio,Social Prediction,Unknown,,Unknown,Google Now
+550,Google,2013,Apr,Wavii,Natural Language Processing,Unknown,30000000.0,Unknown,Google Knowledge Graph
+551,Google,2013,May,Makani Power,Airborne wind turbines,Unknown,,Unknown,X
+552,Google,2013,Jun,Waze,GPS navigation software,Unknown,966000000.0,Unknown,"Google Maps, Waze"
+553,Google,2013,Sep,Bump,Mobile software,Unknown,,Unknown,Google Photos
+554,Google,2013,Oct,Flutter,Gesture recognition technology,Unknown,40000000.0,Unknown,"Google, Android, X"
+555,Google,2013,Oct,FlexyCore,DroidBooster App for Android,Unknown,23000000.0,Unknown,Android
+556,Google,2013,Dec,Schaft,"Robotics, humanoid robots",Unknown,,Unknown,X
+557,Google,2013,Dec,Industrial Perception,"Robotic arms, computer vision",Unknown,,Unknown,X
+558,Google,2013,Dec,Redwood Robotics,Robotic arms,Unknown,,Unknown,X
+559,Google,2013,Dec,Meka Robotics,Robots,Unknown,,Unknown,X
+560,Google,2013,Dec,Holomni,Robotic wheels,Unknown,,Unknown,X
+561,Google,2013,Dec,Bot & Dolly,Robotic cameras,Unknown,,Unknown,X
+562,Google,2013,Dec,Autofuss,Ads and Design,Unknown,,Unknown,X
+563,Google,2014,Jan,Bitspin,Timely App for Android,Unknown,,Unknown,Android
+564,Google,2014,Jan,Nest Labs,Home automation,Unknown,,Unknown,Nest Labs
+565,Google,2014,Jan,Impermium,Internet security,Unknown,,Unknown,Project Zero
+566,Google,2014,Jan,DeepMind Technologies,Artificial intelligence,Unknown,625000000.0,Unknown,Google DeepMind
+567,Google,2014,Feb,SlickLogin,Internet Security,Unknown,,Unknown,Project Zero
+568,Google,2014,Feb,spider.io,Anti-click fraud,Unknown,,Unknown,"DoubleClick, AdSense"
+569,Google,2014,Mar,GreenThrottle,Gadgets,Unknown,,Unknown,Android
+570,Google,2014,Apr,Titan Aerospace,High-altitude UAVs,Unknown,,Unknown,Project Loon
+571,Google,2014,May,Rangespan,E-commerce,Unknown,,Unknown,Google Shopping
+572,Google,2014,May,Adometry,Online advertising attribution,Unknown,,Unknown,Google Analytics AdSense
+573,Google,2014,May,Appetas,Restaurant website creation,Unknown,,Unknown,Google My Business
+574,Google,2014,May,Stackdriver,Cloud computing,Unknown,,Unknown,Google Cloud Platform
+575,Google,2014,May,MyEnergy,Online energy usage monitoring,Unknown,,Unknown,Nest Labs
+576,Google,2014,May,Quest Visual,Augmented reality,Unknown,,Unknown,Google Translate
+577,Google,2014,May,Divide,Mobile device management,Unknown,,Unknown,Android for Work
+578,Google,2014,Jun,Skybox Imaging,Satellite,Unknown,500000000.0,Unknown,"Google Maps, Project Loon"
+579,Google,2014,Jun,mDialog,Online advertising,Unknown,,Unknown,DoubleClick
+580,Google,2014,Jun,Alpental Technologies,Wireless,Unknown,,Unknown,Google
+581,Google,2014,Jun,Dropcam,Home monitoring,Unknown,555000000.0,Unknown,Nest Labs
+582,Google,2014,Jun,Appurify,Automated application testing,Unknown,,Unknown,Android
+583,Google,2014,Jul,Songza,Music streaming,Unknown,,Unknown,"Google Play, Android TV"
+584,Google,2014,Jul,drawElements,Graphics compatibility testing,Unknown,,Unknown,Android
+585,Google,2014,Aug,Emu,IM client,Unknown,,Unknown,"Google Hangouts, Google Now"
+586,Google,2014,Aug,Director,Mobile video,Unknown,,Unknown,"YouTube, Android"
+587,Google,2014,Aug,Jetpac,"Artificial intelligence, image recognition",Unknown,,Unknown,Picasa
+588,Google,2014,Aug,Gecko Design,Mechanical design,Unknown,,Unknown,X
+589,Google,2014,Aug,Zync Render,Cloud-based visual effects software,Unknown,,Unknown,Google Cloud Platform
+590,Google,2014,Sep,Lift Labs,Liftware,Unknown,,Unknown,Verily
+591,Google,2014,Sep,Polar,Social polling,Unknown,,Unknown,Google+
+592,Google,2014,Oct,Firebase,Application development platform,Unknown,,Unknown,Google Cloud Platform
+593,Google,2014,Oct,Dark Blue Labs & Vision Factory,Artificial intelligence,Unknown,10000000.0,Unknown,Google DeepMind
+594,Google,2014,Oct,Revolv,Home automation,Unknown,,Unknown,Nest Labs
+595,Google,2014,Nov,RelativeWave,Mobile software prototyping,Unknown,,Unknown,Android
+596,Google,2014,Dec,Vidmaker,Video editing,Unknown,,Unknown,YouTube
+597,Google,2015,Feb,Launchpad Toys,Child-friendly apps,Unknown,,Unknown,YouTube for Kids
+598,Google,2015,Feb,Odysee,Multimedia sharing and storage,Unknown,,Unknown,Google+
+599,Google,2015,Feb,Softcard,Mobile payments,Unknown,,Unknown,Android Pay
+600,Google,2015,Feb,Red Hot Labs,App advertising and discovery,Unknown,,Unknown,Google Play
+601,Google,2015,Apr,Thrive Audio,Surround sound technology,Unknown,,Unknown,Google Cardboard
+602,Google,2015,Apr,Skillman & Hackett,Virtual reality software,Unknown,,Unknown,Tilt Brush
+603,Google,2015,May,Timeful,Mobile software,Unknown,,Unknown,"Google Inbox, Google Calendar"
+604,Google,2015,May,Pulse.io,Mobile app optimizer,Unknown,,Unknown,Android
+605,Google,2015,Jul,Pixate,Mobile software prototyping,Unknown,,Unknown,Android
+606,Google,2015,Sep,Oyster,E-book subscriptions,Unknown,,Unknown,Google Play Books
+607,Google,2015,Sep,Jibe Mobile,Rich Communication Services,Unknown,,Unknown,Messages
+608,Google,2015,Jun,Agawi,Mobile application streaming,Unknown,,Unknown,"Android, Google Play"
+609,Google,2015,Oct,Digisfera,360-degree photography,Unknown,,Unknown,Street View
+610,Google,2015,Nov,Fly Labs,Video editing,Unknown,,Unknown,Google Photos
+611,Google,2015,Nov,bebop,Cloud software,Unknown,380000000.0,Unknown,Google Cloud Platform
+612,Google,2016,Feb,BandPage,Platform for musicians,Unknown,,Unknown,YouTube
+613,Google,2016,Feb,Pie,Enterprise communications,Unknown,,Unknown,Spaces
+614,Google,2016,May,Synergyse,Interactive learning platform,Unknown,,Unknown,Google Docs
+615,Google,2016,Jun,Webpass,Internet service provider,Unknown,,Unknown,Google Fiber
+616,Google,2016,Jul,Moodstocks,Image recognition,Unknown,,Unknown,Google Photos
+617,Google,2016,Jul,Anvato,Cloud-based video services,Unknown,,Unknown,Google Cloud Platform
+618,Google,2016,Jul,Kifi,Link management,Unknown,,Unknown,Spaces
+619,Google,2016,Jul,LaunchKit,Mobile developer tools,Unknown,,Unknown,Firebase
+620,Google,2016,Aug,Orbitera,Cloud software,Unknown,100000000.0,Unknown,Google Cloud Platform
+621,Google,2016,Sep,Apigee,API management and predictive analytics,Unknown,625000000.0,Unknown,Google Cloud Platform
+622,Google,2016,Sep,Urban Engines,Location-based analytics,Unknown,,Unknown,Google Maps
+623,Google,2016,Sep,API.AI,Natural language processing,Unknown,,Unknown,Google Assistant
+624,Google,2016,Oct,FameBit,Branded content,Unknown,,Unknown,YouTube
+625,Google,2016,Oct,Eyefluence,"Eye tracking, virtual reality",Unknown,,Unknown,-
+626,Google,2016,Nov,LeapDroid,Android Emulator,Unknown,,Unknown,Android
+627,Google,2016,Nov,Qwiklabs,Cloud-based hands-on training platform,Unknown,,Unknown,Google Cloud Platform
+628,Google,2016,Dec,Cronologics,Smartwatches,Unknown,,Unknown,Android Wear
+629,Google,2017,Jan,Limes Audio,Voice communication,Unknown,,Unknown,"Google Duo, Google Hangouts"
+630,Google,2017,Jan,Fabric,Mobile app platform,Unknown,,Unknown,Firebase
+631,Google,2017,Mar,Kaggle,Data science,Unknown,,Unknown,Google Cloud Platform
+632,Google,2017,Mar,AppBridge,Productivity suite,Unknown,,Unknown,Google Docs
+633,Google,2017,May,Owlchemy Labs,Virtual reality studio,Unknown,,Unknown,-
+634,Google,2017,Jul,Halli Labs,Artificial intelligence,Unknown,,Unknown,-
+635,Google,2017,Aug,AIMatter,Computer vision,Unknown,,Unknown,YouTube
+636,Google,2017,Sep,HTC (portions),Talent and intellectual property licenses,Unknown,,Unknown,Google Pixel
+637,Google,2017,Sep,Bitium,Single sign-on and identity management,Unknown,,Unknown,Google Cloud Platform
+638,Google,2017,Oct,Relay Media,AMP converter,Unknown,,Unknown,Accelerated Mobile Pages
+639,Google,2017,Oct,60db,Podcasts,Unknown,,Unknown,"Google Play Music, Google Podcasts"
+640,Google,2018,Jan,Redux,Audio,Unknown,,Unknown,-
+641,Google,2018,Mar,Tenor,GIF image search,Unknown,,Unknown,"Google Images, Gboard"
+642,Google,2018,May,Velostrata,Cloud migration,Unknown,,Unknown,Google Cloud Platform
+643,Google,2018,May,Cask,"Big data, Hadoop",Unknown,,Unknown,Google Cloud Platform
+644,Google,2018,Aug,GraphicsFuzz,GPU reliability,Unknown,,Unknown,Android
+645,Google,2018,Sep,Senosis,Health monitoring,Unknown,,Unknown,Nest Labs
+646,Google,2018,Oct,Onward,"Machine learning, natural language processing",Unknown,,Unknown,-
+647,Google,2018,Nov,Workbench Education,Education technology,Unknown,,Unknown,Google Classroom
+648,Google,2018,Dec,Sigmoid Labs,Indian Railways Train Tracking,Unknown,40000000.0,Unknown,Google Maps
+649,Google,2018,Dec,DevOps Research and Assessment,Research and Assessment,Unknown,,Unknown,Google Cloud Platform
+650,Google,2019,Jan,Superpod,Question and answer app,Unknown,60000000.0,Unknown,Google Assistant
+651,Google,2019,Feb,Alooma,"Big data, cloud migration",Unknown,,Unknown,Google Cloud Platform
+652,Google,2019,Mar,Nightcorn,Video sharing,Unknown,,Unknown,YouTube
+653,Google,2019,Jun,Looker,"Big data, analytics",Unknown,,Unknown,Google Cloud Platform
+654,Google,2019,Jul,Elastifile,File storage,Unknown,,Unknown,Google Cloud Platform
+655,Google,2019,Oct,Socratic,Learning apps,Unknown,,Unknown,Google Classroom
+656,Google,2019,Nov,CloudSimple,Cloud hosting,Unknown,,Unknown,Google Cloud Platform
+657,Google,2019,Dec,Typhoon Studios,Video game development,Unknown,,Unknown,Stadia
+658,Google,2020,Jan,AppSheet,Mobile app development,Unknown,,Unknown,Google Cloud Platform
+659,Google,2020,Jan,Pointy,Local retail inventory feeds,Unknown,163000000.0,Unknown,Google Maps
+660,Google,2020,Feb,Cornerstone Technology B.V.,"Mainframe, cloud migration",Unknown,,Unknown,Google Cloud Platform
+661,Google,2020,Jun,North,Smart glasses,Unknown,180000000.0,Unknown,-
+662,Google,2020,Aug,Stratozone,Cloud Assessment,Unknown,,Unknown,Google Cloud Platform
+663,Google,2020,Dec,Dataform,"Big data, analytics",Unknown,,Unknown,Google Cloud Platform
+664,Google,2020,Dec,Neverware,Chrome OS distribution,Unknown,,Unknown,Chrome OS
+665,Google,2020,Dec,Actifio,"Backup, Disaster Recovery",Unknown,,Unknown,Google Cloud Platform
+666,Google,2021,Jan,Fitbit,Wearables,Unknown,,Unknown,Wear OS
+667,Google,2021,Feb,Provino,Cloud hardware,Unknown,,Unknown,Tensor processing unit
+668,Google,2021,Apr,Dysonics,Audio hardware,Unknown,,Unknown,Pixel Buds
+669,Google,2021,Sep,Playspace,Collaboration tool,Unknown,,Unknown,Google Workspace
+670,Microsoft,1987,Jul,"Forethought, Inc.",Computer software,Unknown,14000000.0,Unknown,-
+671,Microsoft,1991,Mar,Consumers Software,Software,Unknown,,Unknown,-
+672,Microsoft,1992,Jun,Fox Software,PC database software,Unknown,,Unknown,-
+673,Microsoft,1994,Feb,Softimage,Wholesale 3-D visualization software,Unknown,130000000.0,Unknown,-
+674,Microsoft,1994,Sep,Altamira Software,Software,Unknown,,Unknown,-
+675,Microsoft,1994,Nov,NextBase,Software,Unknown,,Unknown,-
+676,Microsoft,1994,Nov,One Tree Software,Software,Unknown,,Unknown,-
+677,Microsoft,1995,Feb,RenderMorphics,3D graphics hardware,Unknown,,Unknown,-
+678,Microsoft,1995,Jul,Network Managers,Systems design,Unknown,,Unknown,-
+679,Microsoft,1995,Oct,The Blue Ribbon SoundWorks,Software,Unknown,,Unknown,-
+680,Microsoft,1995,Nov,Netwise,Computer software,Unknown,,Unknown,-
+681,Microsoft,1995,Dec,Bruce Artwick Organization,Programming,Unknown,,Unknown,-
+682,Microsoft,1996,Jan,Vermeer Technologies,Software,Unknown,133000000.0,Unknown,-
+683,Microsoft,1996,Mar,VGA-Animation Software Div,Software,Unknown,,Unknown,-
+684,Microsoft,1996,Mar,Colusa Software,Software,Unknown,,Unknown,-
+685,Microsoft,1996,Apr,Exos,Video game controllers,Unknown,,Unknown,-
+686,Microsoft,1996,Apr,Aspect Software Engineering,Computer software,Unknown,14150000.0,Unknown,-
+687,Microsoft,1996,Jun,eShop Inc.,Software,Unknown,50000000.0,Unknown,-
+688,Microsoft,1996,Jun,Electric Gravity,Electronic games,Unknown,,Unknown,-
+689,Microsoft,1996,Nov,Panorama Software Sys-On-Line,Software,Unknown,,Unknown,-
+690,Microsoft,1997,Feb,NetCarta,Internet software,Unknown,20000000.0,Unknown,-
+691,Microsoft,1997,Mar,Interse,Internet software,Unknown,,Unknown,-
+692,Microsoft,1997,Apr,WebTV Networks,Internet service provider,Unknown,425000000.0,Unknown,-
+693,Microsoft,1997,May,Dimension X,Java-based platforms,Unknown,,Unknown,-
+694,Microsoft,1997,Jun,Cooper & Peters,Programming,Unknown,,Unknown,-
+695,Microsoft,1997,Jun,LinkAge Software,Internet software development,Unknown,,Unknown,-
+696,Microsoft,1997,Aug,VXtreme,Internet video software,Unknown,,Unknown,-
+697,Microsoft,1997,Dec,Hotmail,Internet software,Unknown,500000000.0,Unknown,-
+698,Microsoft,1998,Feb,Flash Communications,Enterprise instant messaging software,Unknown,,Unknown,-
+699,Microsoft,1998,Apr,Firefly,Relationship management software,Unknown,40000000.0,Unknown,-
+700,Microsoft,1998,Apr,MESA Group,Data sharing software,Unknown,,Unknown,-
+701,Microsoft,1998,Aug,Valence Research,Internet software,Unknown,,Unknown,-
+702,Microsoft,1998,Nov,LinkExchange,Internet advertising network,Unknown,265000000.0,Unknown,-
+703,Microsoft,1999,Jan,FASA Interactive,Video games,Unknown,,Unknown,-
+704,Microsoft,1999,Mar,CompareNet,Shopping online,Unknown,,Unknown,-
+705,Microsoft,1999,Mar,Numinous Technologies,Software,Unknown,,Unknown,-
+706,Microsoft,1999,Apr,Access Software,Video games,Unknown,,Unknown,-
+707,Microsoft,1999,Apr,Interactive Objects-Digital,Web music software,Unknown,,Unknown,-
+708,Microsoft,1999,Apr,Jump Networks,Internet service provider,Unknown,,Unknown,-
+709,Microsoft,1999,Jun,ShadowFactor Software,Wholesale computer software,Unknown,,Unknown,-
+710,Microsoft,1999,Jun,Omnibrowse,Internet software,Unknown,,Unknown,-
+711,Microsoft,1999,Jun,Intrinsa,Defect detection software,Unknown,58900000.0,Unknown,-
+712,Microsoft,1999,Jul,Sendit,Application software,Unknown,125420000.0,Unknown,-
+713,Microsoft,1999,Jul,Zoomit,Encryption software,Unknown,,Unknown,-
+714,Microsoft,1999,Jul,STNC,Community software,Unknown,,Unknown,-
+715,Microsoft,1999,Sep,Softway Systems,Computer programming,Unknown,,Unknown,-
+716,Microsoft,1999,Oct,Entropic,Software,Unknown,,Unknown,-
+717,Microsoft,2000,Jan,Visio Corporation,Wholesale drawing software,Unknown,1375000000.0,Unknown,-
+718,Microsoft,2000,Feb,Peach Networks,Digital TV services,Unknown,,Unknown,-
+719,Microsoft,2000,Mar,Travelscape,Internet service provider,Unknown,89750000.0,Unknown,-
+720,Microsoft,2000,Apr,Titus Communications,Cable television,Unknown,944800000.0,Unknown,-
+721,Microsoft,2000,Jun,Bungie,Video games,Unknown,,Unknown,-
+722,Microsoft,2000,Jul,NetGames,Software,Unknown,,Unknown,-
+723,Microsoft,2000,Sep,MongoMusic,Online music search engine,Unknown,65000000.0,Unknown,-
+724,Microsoft,2000,Sep,Pacific Microsonics,Digital audio technology,Unknown,,Unknown,-
+725,Microsoft,2000,Dec,Digital Anvil,Video games,Unknown,,Unknown,-
+726,Microsoft,2001,Mar,Vacationspot,Internet service provider,Unknown,70850000.0,Unknown,-
+727,Microsoft,2001,Apr,Great Plains Software,Business management software,Unknown,939884000.0,Unknown,-
+728,Microsoft,2001,May,Intellisol International,Software,Unknown,,Unknown,-
+729,Microsoft,2001,May,Ensemble Studios,Video games,Unknown,,Unknown,-
+730,Microsoft,2001,May,NCompass Labs,Internet software,Unknown,36000000.0,Unknown,-
+731,Microsoft,2001,Jun,Maximal Innovative Intelligence,Software,Unknown,20000000.0,Unknown,-
+732,Microsoft,2001,Jul,Yupi,Online Spanish portal,Unknown,,Unknown,-
+733,Microsoft,2002,Mar,Classic Custom Vacations,Travel agency,Unknown,78000000.0,Unknown,-
+734,Microsoft,2002,May,Sales Management Systems,Software,Unknown,,Unknown,-
+735,Microsoft,2002,Jul,Navision,Software programming,Unknown,1330000000.0,Unknown,-
+736,Microsoft,2002,Jul,Mobilocity,Computer consulting,Unknown,,Unknown,-
+737,Microsoft,2002,Sep,XDegrees,Security software,Unknown,,Unknown,-
+738,Microsoft,2002,Sep,Rare,Video games,Unknown,375000000.0,Unknown,-
+739,Microsoft,2002,Dec,Vicinity,Online enterprise location,Unknown,95849000.0,Unknown,-
+740,Microsoft,2003,Feb,Connectix,Software,Unknown,,Unknown,-
+741,Microsoft,2003,Mar,DCG,Internet software,Unknown,,Unknown,-
+742,Microsoft,2003,Apr,PlaceWare,Web conferencing,Unknown,200000000.0,Unknown,-
+743,Microsoft,2003,May,G.A. Sullivan,Information technology,Unknown,,Unknown,-
+744,Microsoft,2003,Jun,GeCAD Software,Antivirus technology,Unknown,,Unknown,-
+745,Microsoft,2003,Aug,3DO Co-High Heat Baseball,Software,Unknown,450000.0,Unknown,-
+746,Microsoft,2004,Apr,Encore Bus Solutions-IP Asts,IP assets,Unknown,,Unknown,-
+747,Microsoft,2004,Apr,ActiveViews,Reporting systems,Unknown,,Unknown,-
+748,Microsoft,2004,Jul,Lookout Software,Personal search tool,Unknown,,Unknown,-
+749,Microsoft,2004,Dec,GIANT Company Software,Anti-spyware,Unknown,,Unknown,-
+750,Microsoft,2005,Mar,en'tegrate,Software,Unknown,,Unknown,-
+751,Microsoft,2005,Apr,Groove Networks,Community software,Unknown,,Unknown,-
+752,Microsoft,2005,May,MessageCast,Messaging,Unknown,7000000.0,Unknown,-
+753,Microsoft,2005,May,Tsinghua-Shenxun-Cert Asts,Certain assets,Unknown,15000000.0,Unknown,-
+754,Microsoft,2005,Jun,Sybari Software,Software,Unknown,,Unknown,-
+755,Microsoft,2005,Aug,Teleo,VoIP,Unknown,,Unknown,-
+756,Microsoft,2005,Aug,FrontBridge Technologies,Email protection,Unknown,,Unknown,-
+757,Microsoft,2005,Sep,Alacris,Certificate management software,Unknown,,Unknown,-
+758,Microsoft,2005,Nov,media-streams.com,Software,Unknown,,Unknown,-
+759,Microsoft,2005,Nov,5th Finger,Mobile,Unknown,3153000.0,Unknown,-
+760,Microsoft,2006,Jan,UMT-Software and IP Assets,Software,Unknown,,Unknown,-
+761,Microsoft,2006,Feb,MotionBridge,Search,Unknown,17858000.0,Unknown,-
+762,Microsoft,2006,Feb,Seadragon Software,Software,Unknown,,Unknown,-
+763,Microsoft,2006,Mar,Apptimum,Software,Unknown,,Unknown,-
+764,Microsoft,2006,Mar,Onfolio,Internet software,Unknown,,Unknown,-
+765,Microsoft,2006,Apr,Lionhead Studios,Video games,Unknown,,Unknown,-
+766,Microsoft,2006,Apr,AssetMetrix,Enterprise asset intelligence (SaaS),Unknown,18000000.0,Unknown,-
+767,Microsoft,2006,May,Massive Incorporated,Video game advertising,Unknown,,Unknown,-
+768,Microsoft,2006,May,Vexcel,Mapping software,Unknown,,Unknown,-
+769,Microsoft,2006,May,DeepMetrix,Web log analysis,Unknown,,Unknown,-
+770,Microsoft,2006,Jun,ProClarity,Analysis software,Unknown,,Unknown,-
+771,Microsoft,2006,Jun,iView Multimedia,Digital asset management,Unknown,,Unknown,-
+772,Microsoft,2006,Jul,Softricity,Application virtualization software,Unknown,,Unknown,-
+773,Microsoft,2006,Jul,Winternals Software,Software,Unknown,,Unknown,-
+774,Microsoft,2006,Jul,Whale Communications,Applications,Unknown,,Unknown,-
+775,Microsoft,2006,Sep,Gteko,Applications,Unknown,,Unknown,-
+776,Microsoft,2006,Oct,DesktopStandard,Applications,Unknown,,Unknown,-
+777,Microsoft,2006,Oct,Colloquis,Natural language software,Unknown,,Unknown,-
+778,Microsoft,2007,Mar,Medstory,Internet search engine,Unknown,,Unknown,-
+779,Microsoft,2007,Mar,devBiz Business Solutions,Software tools,Unknown,,Unknown,-
+780,Microsoft,2007,May,ScreenTonic,Advertising and marketing,Unknown,,Unknown,-
+781,Microsoft,2007,May,Tellme Networks,Mobile phone software,Unknown,,Unknown,-
+782,Microsoft,2007,May,SoftArtisans,Business Intelligence software,Unknown,,Unknown,-
+783,Microsoft,2007,Jun,Engyro,Information technology,Unknown,,Unknown,-
+784,Microsoft,2007,Jun,Stratature,Master data management,Unknown,,Unknown,-
+785,Microsoft,2007,Jun,Savvis Inc-Data Centers,Networking,Unknown,200000000.0,Unknown,-
+786,Microsoft,2007,Aug,AdECN,Ad Exchange,Unknown,45000000.0,Unknown,-
+787,Microsoft,2007,Aug,aQuantive,Digital marketing,Unknown,6333000000.0,Unknown,-
+788,Microsoft,2007,Oct,Jellyfish.com,Search engine,Unknown,,Unknown,-
+789,Microsoft,2007,Oct,Parlano,Enterprise messaging software,Unknown,,Unknown,-
+790,Microsoft,2007,Oct,Global Care Solutions-Assets,Assets,Unknown,,Unknown,-
+791,Microsoft,2007,Nov,HOB Business Solutions,Information technology,Unknown,,Unknown,-
+792,Microsoft,2007,Nov,Musiwave,Mobile music entertainment,Unknown,,Unknown,-
+793,Microsoft,2007,Dec,Multimap.com,Mapping,Unknown,,Unknown,-
+794,Microsoft,2008,Jan,Calista Technologies,Software,Unknown,,Unknown,-
+795,Microsoft,2008,Feb,Caligari Corporation,Software,Unknown,,Unknown,-
+796,Microsoft,2008,Feb,YaData,Software,Unknown,,Unknown,-
+797,Microsoft,2008,Mar,Rapt,Advertising yield management software,Unknown,,Unknown,-
+798,Microsoft,2008,Mar,Komoku,Rootkit security software,Unknown,5000000.0,Unknown,-
+799,Microsoft,2008,Mar,90 Degree Software,Business intelligence software,Unknown,,Unknown,-
+800,Microsoft,2008,Apr,Farecast,Online search software,Unknown,75000000.0,Unknown,-
+801,Microsoft,2008,Apr,Danger,Mobile Internet software,Unknown,500000000.0,Unknown,-
+802,Microsoft,2008,Apr,Fast Search & Transfer,Enterprise search[clarification needed],Unknown,1191000000.0,Unknown,-
+803,Microsoft,2008,May,Kidaro,Software,Unknown,,Unknown,-
+804,Microsoft,2008,Jun,Quadreon,Software,Unknown,,Unknown,-
+805,Microsoft,2008,Jun,Navic Networks,Management software,Unknown,,Unknown,-
+806,Microsoft,2008,Jun,Mobicomp,Mobile applications,Unknown,,Unknown,-
+807,Microsoft,2008,Aug,Powerset,Semantic Search,Unknown,,Unknown,-
+808,Microsoft,2008,Sep,DATAllegro,Data software,Unknown,,Unknown,-
+809,Microsoft,2008,Sep,Greenfield Online,Search and e-commerce services,Unknown,486000000.0,Unknown,-
+810,Microsoft,2009,Mar,3DV Systems,"Developer of ZCam, a time-of-flight camera",Unknown,35000000.0,Unknown,-
+811,Microsoft,2009,May,BigPark,Video games interactive online gaming,Unknown,,Unknown,-
+812,Microsoft,2009,Jun,Rosetta Biosoftware,Bioinformatics solutions for life science research,Unknown,,Unknown,-
+813,Microsoft,2009,Sep,Interactive Supercomputing,Software,Unknown,,Unknown,-
+814,Microsoft,2009,Dec,Opalis Software,Software,Unknown,,Unknown,-
+815,Microsoft,2010,Feb,"Sentillion, Inc.",Software for the healthcare industry,Unknown,,Unknown,-
+816,Microsoft,2010,Oct,"AVIcode, Inc.",.Net monitoring technology,Unknown,,Unknown,-
+817,Microsoft,2010,Oct,"Canesta, Inc.",3D sensing technology,Unknown,,Unknown,-
+818,Microsoft,2011,May,Skype Technologies,Telecommunications,Unknown,8500000000.0,Unknown,-
+819,Microsoft,2011,Jun,Prodiance,Software,Unknown,,Unknown,-
+820,Microsoft,2011,Oct,Twisted Pixel Games,Video games,Unknown,,Unknown,-
+821,Microsoft,2011,Nov,Videosurf,Video search,Unknown,100000000.0,Unknown,-
+822,Microsoft,2012,Jun,Press Play,Video games,Unknown,,Unknown,-
+823,Microsoft,2012,Jun,Yammer,Social networking,Unknown,1200000000.0,Unknown,-
+824,Microsoft,2012,Jul,Perceptive Pixel,Multi touch hardware,Unknown,,Unknown,-
+825,Microsoft,2012,Oct,PhoneFactor,Two-factor authentication system,Unknown,,Unknown,-
+826,Microsoft,2012,Oct,StorSimple,Cloud-storage appliance vendor,Unknown,,Unknown,-
+827,Microsoft,2012,Oct,MarketingPilot,Marketing automation firm,Unknown,,Unknown,-
+828,Microsoft,2013,Jan,id8 Group R2 Studios,Home automation,Unknown,,Unknown,-
+829,Microsoft,2013,Feb,Pando Networks,Peer-to-peer (P2P) media distribution,Unknown,,Unknown,-
+830,Microsoft,2013,Mar,MetricsHub,Cloud monitoring,Unknown,,Unknown,-
+831,Microsoft,2013,Mar,Netbreeze,Social analytics,Unknown,,Unknown,-
+832,Microsoft,2013,Jun,InRelease,Release management,Unknown,,Unknown,-
+833,Microsoft,2013,Sep,Nokia mobile phones unit,"Mobile phones, smartphones",Unknown,7200000000.0,Unknown,-
+834,Microsoft,2013,Oct,HLW Software,RDP applications,Unknown,,Unknown,-
+835,Microsoft,2013,Oct,Apiphany,API management,Unknown,,Unknown,-
+836,Microsoft,2014,Jan,Parature,Customer service software,Unknown,100000000.0,Unknown,-
+837,Microsoft,2014,May,GreenButton,Cloud computing,Unknown,,Unknown,-
+838,Microsoft,2014,May,Capptain,(Mobile) application development,Unknown,,Unknown,-
+839,Microsoft,2014,Jul,SyntaxTree,Developer tools,Unknown,,Unknown,-
+840,Microsoft,2014,Jul,InMage,Disaster recovery solutions,Unknown,,Unknown,-
+841,Microsoft,2014,Aug,Inception Mobile Inc.,Software,Unknown,,Unknown,-
+842,Microsoft,2014,Nov,Mojang,Video games,Unknown,2500000000.0,Unknown,-
+843,Microsoft,2014,Nov,Aorato,Enterprise security & machine learning,Unknown,,Unknown,-
+844,Microsoft,2014,Dec,Acompli,Mobile email apps,Unknown,,Unknown,-
+845,Microsoft,2014,Dec,HockeyApp,Mobile beta distribution & crash analytics,Unknown,,Unknown,-
+846,Microsoft,2015,Jan,Equivio,Text analytics service,Unknown,,Unknown,-
+847,Microsoft,2015,Jan,Revolution Analytics,Statistical computing and predictive analytics,Unknown,,Unknown,-
+848,Microsoft,2015,Feb,"Sunrise Atelier, Inc.",Sunrise Calendar applications,Unknown,100000000.0,Unknown,-
+849,Microsoft,2015,Feb,N-trig,Styli and pen input hardware and software,Unknown,200000000.0,Unknown,-
+850,Microsoft,2015,Mar,LiveLoop,PowerPoint collaboration,Unknown,,Unknown,-
+851,Microsoft,2015,Apr,"Datazen Software, Inc.",Mobile business intelligence & data visualization,Unknown,,Unknown,-
+852,Microsoft,2015,Jun,6 Wunderkinder GmbH,Wunderlist to-do list applications,Unknown,,Unknown,-
+853,Microsoft,2015,Jun,BlueStripe Software,Application management,Unknown,,Unknown,-
+854,Microsoft,2015,Jul,FieldOne Systems LLC,Enterprise field service,Unknown,,Unknown,-
+855,Microsoft,2015,Jul,Adallom,Cloud security,Unknown,320000000.0,Unknown,-
+856,Microsoft,2015,Aug,"Incent Games, LLC",Sales-gamification,Unknown,,Unknown,-
+857,Microsoft,2015,Sep,"VoloMetrix, Inc.",Organisational analytics,Unknown,,Unknown,-
+858,Microsoft,2015,Sep,"Double Labs, Inc.",Mobile lock screen software,Unknown,,Unknown,-
+859,Microsoft,2015,Sep,Adxstudio Inc.,Web portal and application lifecycle management solutions,Unknown,,Unknown,-
+860,Microsoft,2015,Oct,Havok,Video game physics engine,Unknown,,Unknown,-
+861,Microsoft,2015,Nov,"Mobile Data Labs, Inc.","MileIQ, a mileage tracking application",Unknown,,Unknown,-
+862,Microsoft,2015,Nov,Secure Islands Technologies Ltd.,Data protection,Unknown,,Unknown,-
+863,Microsoft,2015,Dec,Metanautix,Big data analytics,Unknown,,Unknown,-
+864,Microsoft,2015,Dec,"Talko, Inc.",Mobile communications,Unknown,,Unknown,-
+865,Microsoft,2016,Jan,Teacher Gaming LLC,Education software,Unknown,,Unknown,-
+866,Microsoft,2016,Feb,SwiftKey,Virtual keyboard,Unknown,250000000.0,Unknown,-
+867,Microsoft,2016,Feb,Groove,Music discovery,Unknown,,Unknown,-
+868,Microsoft,2016,Feb,Xamarin,Mobile application development,Unknown,,Unknown,-
+869,Microsoft,2016,May,Solair,Internet of Things platform,Unknown,,Unknown,-
+870,Microsoft,2016,Jun,Wand Labs,Conversation as a service,Unknown,,Unknown,-
+871,Microsoft,2016,Aug,Beam,Video game streaming,Unknown,,Unknown,-
+872,Microsoft,2016,Aug,Genee,AI-powered scheduling assistant service,Unknown,,Unknown,-
+873,Microsoft,2016,Dec,LinkedIn,Professional social network,Unknown,26200000000.0,Unknown,-
+874,Microsoft,2017,Jan,Maluuba,Artificial intelligence,Unknown,,Unknown,-
+875,Microsoft,2017,Jan,Simplygon,3D graphics optimization,Unknown,,Unknown,-
+876,Microsoft,2017,Apr,Deis,Container management,Unknown,,Unknown,-
+877,Microsoft,2017,Apr,Intentional Software,Intentional programming,Unknown,,Unknown,-
+878,Microsoft,2017,Jun,Hexadite,Cybersecurity,Unknown,100000000.0,Unknown,-
+879,Microsoft,2017,Jun,Cloudyn,Cloud business management,Unknown,50000000.0,Unknown,-
+880,Microsoft,2017,Aug,Cycle Computing,Cloud HPC,Unknown,,Unknown,-
+881,Microsoft,2017,Oct,AltspaceVR,Virtual reality,Unknown,,Unknown,-
+882,Microsoft,2017,Nov,SWNG,Cinemagraphic photo app,Unknown,,Unknown,-
+883,Microsoft,2018,Jan,Avere Systems,Data management,Unknown,,Unknown,-
+884,Microsoft,2018,Jan,Playfab,Gaming backend service,Unknown,,Unknown,-
+885,Microsoft,2018,May,Semantic Machines,Conversational AI,Unknown,400000000.0,Unknown,-
+886,Microsoft,2018,Jun,Ninja Theory,Video games,Unknown,,Unknown,-
+887,Microsoft,2018,Jun,Undead Labs,Video games,Unknown,,Unknown,-
+888,Microsoft,2018,Jun,Compulsion Games,Video games,Unknown,,Unknown,-
+889,Microsoft,2018,Jun,Playground Games,Video games,Unknown,,Unknown,-
+890,Microsoft,2018,Jun,Flipgrid,"Education, video discussion platform",Unknown,,Unknown,-
+891,Microsoft,2018,Jun,Bonsai,Industrial AI platform,Unknown,,Unknown,-
+892,Microsoft,2018,Sep,Lobe,Artificial intelligence,Unknown,,Unknown,-
+893,Microsoft,2018,Oct,Glint,Employee engagement,Unknown,400000000.0,Unknown,-
+894,Microsoft,2018,Oct,GitHub,Software development and version control platform,Unknown,7500000000.0,Unknown,-
+895,Microsoft,2018,Nov,inXile Entertainment,Video games,Unknown,,Unknown,-
+896,Microsoft,2018,Nov,Obsidian Entertainment,Video games,Unknown,,Unknown,-
+897,Microsoft,2018,Nov,XOXCO,Conversational AI,Unknown,,Unknown,-
+898,Microsoft,2018,Nov,FSLogix,Application provisioning and virtualization,Unknown,,Unknown,-
+899,Microsoft,2018,Nov,Spectrum,Social networks for design and development,Unknown,,Unknown,-
+900,Microsoft,2019,Jan,Citus Data,Database management,Unknown,,Unknown,-
+901,Microsoft,2019,Feb,DataSense,Database management,Unknown,,Unknown,-
+902,Microsoft,2019,Apr,Express Logic,Real-time operating systems,Unknown,,Unknown,-
+903,Microsoft,2019,Jun,Double Fine Productions,Video games,Unknown,,Unknown,-
+904,Microsoft,2019,Jul,BlueTalon,Data privacy and governance service,Unknown,,Unknown,-
+905,Microsoft,2019,Aug,PromoteIQ,Retail e-commerce improvement,Unknown,,Unknown,-
+906,Microsoft,2019,Aug,jClarity,Java software optimization,Unknown,,Unknown,-
+907,Microsoft,2019,Sep,Movere,Cloud migration,Unknown,,Unknown,-
+908,Microsoft,2019,Oct,Mover,File migration,Unknown,,Unknown,-
+909,Microsoft,2020,Mar,Affirmed Networks,5G Networking,Unknown,1350000000.0,Unknown,-
+910,Microsoft,2020,May,Metaswitch Networks,5G Networking,Unknown,,Unknown,-
+911,Microsoft,2020,May,Softomotive,Robotic Process Automation,Unknown,,Unknown,-
+912,Microsoft,2020,Jun,ADRM Software,data modeling startup,Unknown,,Unknown,-
+913,Microsoft,2020,Jun,CyberX,IoT/OT Security,Unknown,165000000.0,Unknown,-
+914,Microsoft,2020,Jul,Orions Systems,Dynamics 365 - SMart vision,Unknown,,Unknown,-
+915,Microsoft,2020,Sep,ZeniMax Media,Video games,Unknown,8100000000.0,Unknown,-
+916,Microsoft,2020,Dec,Smash.gg,Esports,Unknown,,Unknown,-
+917,Microsoft,2021,Mar,The Marsden Group,Tech in complex industrial environments,Unknown,,Unknown,-
+918,Microsoft,2021,Apr,Nuance Communications,Speech synthesis and speech recognition,Unknown,19700000000.0,Unknown,-
+919,Microsoft,2021,Jun,ReFirm Labs,IoT security and embedded devices,Unknown,,Unknown,-
+920,Microsoft,2021,Jun,AT&T Technology Network Cloud,5G Networking,Unknown,,Unknown,-
+921,Microsoft,2021,Jul,RiskIQ,Cybersecurity ransomware,Unknown,500000000.0,Unknown,-
+922,Microsoft,2021,Jul,CloudKnox,Cloud infrastructure entitlement management security,Unknown,,Unknown,-
+923,Microsoft,2021,Jul,Suplari,Software,Unknown,,Unknown,-
+924,Microsoft,2021,Aug,Peer5,Peer 2 Peer Network Technology,Unknown,,Unknown,-
+925,Microsoft,2021,Sep,Clipchamp,Video-editing software,Unknown,,Unknown,-
+926,Microsoft,2021,Sep,TakeLessons,Education,Unknown,,Unknown,-
+927,Microsoft,2021,Oct,Ally.io,Productivity,Unknown,,Unknown,-
+928,Blackberry,2001,Nov,Plazmic Inc.,Software,Unknown,,Unknown,-
+929,Blackberry,2002,Aug,TeamOn Systes Inc.,Software provider,Unknown,,Unknown,-
+930,Blackberry,2005,Feb,Nextair Inc.,Mobile app design studio and apps,Unknown,,Unknown,-
+931,Blackberry,2006,Mar,Ascendent Systems,Enterprise voice mobility solutions,Unknown,,Unknown,-
+932,Blackberry,2006,Jun,Slipstream Data Inc.,Data compression,Unknown,,Unknown,-
+933,Blackberry,2006,Nov,Epoch Integration,Wireless network firm,Unknown,,Unknown,-
+934,Blackberry,2009,Jan,Certicom,Cryptography,Unknown,,Unknown,-
+935,Blackberry,2009,Jan,Chalk Media,Software,Unknown,23125000.0,Unknown,-
+936,Blackberry,2009,Feb,Alt-N Technologies,Mail transfer agent,Unknown,,Unknown,-
+937,Blackberry,2009,Jun,Dash Navigation,Car navigation systems,Unknown,,Unknown,-
+938,Blackberry,2009,Aug,Torch Mobile,WebKit mobile browser,Unknown,,Unknown,-
+939,Blackberry,2010,Mar,Viigo,News / data aggregation,Unknown,,Unknown,-
+940,Blackberry,2010,Apr,QNX Software Systems,Unix-like OS,Unknown,200000000.0,Unknown,-
+941,Blackberry,2010,Aug,Cellmania,App store software maker,Unknown,,Unknown,-
+942,Blackberry,2010,Sep,Documents To Go and other assets,Office suite,Unknown,50000000.0,Unknown,-
+943,Blackberry,2010,Dec,The Astonishing Tribe,Interface wizards,Unknown,150000000.0,Unknown,-
+944,Blackberry,2011,Feb,Gist,Professional contact manager,Unknown,,Unknown,-
+945,Blackberry,2011,Mar,tinyHippos,Mobile web development,Unknown,,Unknown,-
+946,Blackberry,2011,Apr,Tungle.me,Social calendaring,Unknown,,Unknown,-
+947,Blackberry,2011,Jun,Scoreloop,Social gaming,Unknown,71000000.0,Unknown,-
+948,Blackberry,2011,May,Ubitexx,Mobile device management,Unknown,,Unknown,-
+949,Blackberry,2011,Jul,Jaycut,Video editing,Unknown,,Unknown,-
+950,Blackberry,2011,Oct,NewBay,Content provider,Unknown,100000000.0,Unknown,-
+951,Blackberry,2012,Mar,Paratek,RF multi-band handsets,Unknown,,Unknown,-
+952,Blackberry,2013,May,Scroon,Social marketing company,Unknown,,Unknown,-
+953,Blackberry,2014,Jul,Secusmart GmbH,Voice and data encryption,Unknown,,Unknown,-
+954,Blackberry,2014,Sep,Movirtu,Virtual SIM solutions,Unknown,,Unknown,-
+955,Blackberry,2015,Apr,WatchDox Ltd.,Enterprise data sync and share,Unknown,,Unknown,-
+956,Blackberry,2015,Jul,"AtHoc, Inc.",Networked crisis communications,Unknown,,Unknown,-
+957,Blackberry,2015,Aug,Good Technology,Mobile security provider,Unknown,425000000.0,Unknown,-
+958,Blackberry,2016,Feb,Encription Ltd.,Cybersecurity services,Unknown,,Unknown,-
+959,Blackberry,2018,Nov,Cylance Inc.,Security firm,Unknown,1400000000.0,Unknown,-
+960,Ebay,1998,Jul,Up4Sale.com,Online auction,Unknown,,Unknown,-
+961,Ebay,1999,Apr,Butterfield & Butterfield,Auction house,Unknown,260000000.0,Unknown,-
+962,Ebay,1999,May,Billpoint,E-commerce payment systems,Unknown,,Unknown,-
+963,Ebay,1999,May,Kruse International,Car auctions,Unknown,,Unknown,-
+964,Ebay,1999,Jun,Alando,Auction house,Unknown,43000000.0,Unknown,-
+965,Ebay,1999,Oct,Blackthorne,Listing tool,Unknown,,Unknown,-
+966,Ebay,2000,Jun,Half.com,Online marketplace,Unknown,318000000.0,Unknown,-
+967,Ebay,2000,Dec,Precision Buying Service,E-commerce payment systems,Unknown,,Unknown,-
+968,Ebay,2001,Jan,Internet Auction Co.,Online auction,Unknown,120000000.0,Unknown,-
+969,Ebay,2001,Mar,iBazar,Online auction,Unknown,93000000.0,Unknown,-
+970,Ebay,2002,Jul,PayPal,E-commerce payment systems,Unknown,1500000000.0,Unknown,-
+971,Ebay,2003,Jan,CARad.com,Online auction,Unknown,,Unknown,-
+972,Ebay,2003,Jul,EachNet,Electronic commerce,Unknown,150000000.0,Unknown,-
+973,Ebay,2004,Jan,mobile.de,Vehicles classifieds,Unknown,152000000.0,Unknown,-
+974,Ebay,2004,Jun,Baazee.com,Online auction,Unknown,50000000.0,Unknown,-
+975,Ebay,2004,Aug,Craigslist,Classified advertising,Unknown,13500000.0,Unknown,-
+976,Ebay,2004,Nov,Marktplaats.nl,Classified advertising,Unknown,290000000.0,Unknown,-
+977,Ebay,2004,Dec,Rent.com,Classified advertising,Unknown,415000000.0,Unknown,-
+978,Ebay,2005,May,Loquo,Classified advertising,Unknown,,Unknown,-
+979,Ebay,2005,May,Gumtree,Classified advertising,Unknown,,Unknown,-
+980,Ebay,2005,Jun,Shopping.com,Price comparison service,Unknown,620000000.0,Unknown,-
+981,Ebay,2005,Jun,OpusForum.org,Classified advertising,Unknown,,Unknown,-
+982,Ebay,2005,Sep,Skype Limited,Software for voice & video calls,Unknown,2600000000.0,Unknown,-
+983,Ebay,2006,Apr,Tradera,Online auction,Unknown,48000000.0,Unknown,-
+984,Ebay,2007,May,StumbleUpon,Browser plugin,Unknown,75000000.0,Unknown,-
+985,Ebay,2007,Jan,StubHub,Electronic commerce,Unknown,310000000.0,Unknown,-
+986,Ebay,2007,May,GittiGidiyor,Electronic commerce,Unknown,217500000.0,Unknown,-
+987,Ebay,2006,Mar,Meetup.com,Social network service,Unknown,10000000.0,Unknown,-
+988,Ebay,2008,Jan,Fraud Sciences,Online risk management,Unknown,169000000.0,Unknown,-
+989,Ebay,2008,Oct,Bill Me Later,Electronic commerce,Unknown,1200000000.0,Unknown,-
+990,Ebay,2008,Oct,dba.dk & bilbasen.dk,Classified advertising,Unknown,390000000.0,Unknown,-
+991,Ebay,2009,Jan,Positronic Inc.,Machine learning,Unknown,,Unknown,-
+992,Ebay,2009,Apr,G-Market,Electronic commerce,Unknown,1200000000.0,Unknown,-
+993,Ebay,2010,Mar,Magento,Electronic commerce,Unknown,225000000.0,Unknown,-
+994,Ebay,2010,Jun,RedLaser,Mobile applications,Unknown,10000000.0,Unknown,-
+995,Ebay,2010,Dec,Milo.com,Shopping engine,Unknown,75000000.0,Unknown,-
+996,Ebay,2010,Dec,brands4friends,Electronic commerce,Unknown,200000000.0,Unknown,-
+997,Ebay,2011,Mar,GSI Commerce,Marketing/fulfillment,Unknown,2400000000.0,Unknown,-
+998,Ebay,2011,Mar,"Where, Inc.",Local search and recommendation,Unknown,135000000.0,Unknown,-
+999,Ebay,2011,May,MissionFish,Nonprofit fundraising,Unknown,,Unknown,-
+1000,Ebay,2011,Jun,alaMaula,Online classifieds,Unknown,,Unknown,-
+1001,Ebay,2011,Jul,Zong,Payments through mobile carrier billing,Unknown,240000000.0,Unknown,-
+1002,Ebay,2011,Sep,The Gifts Project,Group purchasing of gifts,Unknown,50000000.0,Unknown,-
+1003,Ebay,2011,Dec,Zvents,Local event listings,Unknown,,Unknown,-
+1004,Ebay,2011,Dec,BillSAFE,Billing technology,Unknown,,Unknown,-
+1005,Ebay,2012,Sep,Svpply,Social shopping,Unknown,,Unknown,-
+1006,Ebay,2013,Jul,2dehands.be and 2ememain.be,Classified advertising,Unknown,,Unknown,-
+1007,Ebay,2013,Sep,Decide.com,Price forecasting,Unknown,,Unknown,-
+1008,Ebay,2013,Sep,Braintree,Payments,Unknown,800000000.0,Unknown,-
+1009,Ebay,2013,Sep,Bureau of Trade,Content / commerce,Unknown,,Unknown,-
+1010,Ebay,2013,Oct,Shutl,Rapid fulfillment service,Unknown,,Unknown,-
+1011,Ebay,2014,Feb,PhiSix Fashion Labs,Virtual clothing,Unknown,,Unknown,-
+1012,Ebay,2015,Jan,Vivanuncios,Online classifieds,Unknown,,Unknown,-
+1013,Ebay,2015,Jul,Twice,Secondhand clothing retailer,Unknown,,Unknown,-
+1014,Ebay,2016,Mar,Cargigi,Inventory management,Unknown,,Unknown,-
+1015,Ebay,2016,May,ExpertMaker,Machine learning,Unknown,,Unknown,-
+1016,Ebay,2016,May,Ticketbis,Online ticket marketplace,Unknown,,Unknown,-
+1017,Ebay,2016,Jul,SalesPredict,Online commerce,Unknown,,Unknown,-
+1018,Ebay,2016,Oct,Corrigon,Image recognition,Unknown,,Unknown,-
+1019,Ebay,2017,Aug,Flipkart,Online commerce,Unknown,,Unknown,-
+1020,Ebay,2017,Dec,Terapeak,Data tools,Unknown,,Unknown,-
+1021,Ebay,2018,Oct,Motors.co.uk,Online commerce,Unknown,,Unknown,-
+1022,Ebay,2020,May,"CarsGuide, Autoscout",Online commerce,Unknown,,Unknown,-
+1023,Ibm,2001,Jun,Mainspring,Business strategy consulting,United States,80000000.0,Unknown,-
+1024,Ibm,2001,Jul,Informix Corporation,Database software,United States,1000000000.0,Unknown,-
+1025,Ibm,2002,Jan,"CrossWorlds Software, Inc.",Software,United States,129000000.0,Unknown,-
+1026,Ibm,2002,Jun,Metamerge,Identity management,Norway,,Unknown,-
+1027,Ibm,2002,Aug,"Trellisoft, Inc.",Enterprise storage,United States,,Unknown,-
+1028,Ibm,2002,Sep,"Holosofx, Inc.",Business Process Management,United States,,Unknown,-
+1029,Ibm,2002,Oct,PWC Consulting from PricewaterhouseCoopers,Business Consulting and Technology Services,United States,3500000000.0,Unknown,-
+1030,Ibm,2002,Oct,Access360,Software,United States,,Unknown,-
+1031,Ibm,2002,Oct,EADS Matra Datavision,Product lifecycle management,United States,,Unknown,-
+1032,Ibm,2002,Nov,Tarian Software,Records Management,Canada,,Unknown,-
+1033,Ibm,2003,Feb,Rational Software Corporation,Software Development,United States,2100000000.0,Unknown,-
+1034,Ibm,2003,May,Think Dynamics,Software,Canada,,Unknown,-
+1035,Ibm,2003,Jul,Information Laboratory,Software,United States,,Unknown,-
+1036,Ibm,2003,Jul,Aptrix,Software,Australia,,Unknown,-
+1037,Ibm,2003,Oct,CrossAccess Corporation,Enterprise Information Integration,United States,,Unknown,-
+1038,Ibm,2003,Nov,"Productivity Solutions, Inc.",Automated Self-Checkout Systems,United States,,Unknown,-
+1039,Ibm,2003,Dec,"Green Pasture Software, Inc.",Content management software,United States,,Unknown,-
+1040,Ibm,2004,Apr,Trigo Technologies,Product information management,United States,,Unknown,-
+1041,Ibm,2004,Apr,Daksh e-Services,BPO Services,India,170000000.0,Unknown,-
+1042,Ibm,2004,Apr,Business Continuity Services unit of Schlumberger,IT Services,France,,Unknown,-
+1043,Ibm,2004,Jun,Candle Corporation,Infrastructure management,United States,,Unknown,-
+1044,Ibm,2004,Jul,Alphablox Corporation,Business Intelligence,United States,,Unknown,-
+1045,Ibm,2004,Jul,Cyanea Systems,Application management software,United States,,Unknown,-
+1046,Ibm,2004,Oct,Venetica,Enterprise Information Integration,United States,,Unknown,-
+1047,Ibm,2004,Nov,Systemcorp ALG Ltd.,Project Portfolio Management (PPM) software,Canada,,Unknown,-
+1048,Ibm,2004,Nov,Liberty Insurance Services,Business process services,United States,,Unknown,-
+1049,Ibm,2004,Dec,Maersk Data and DMdata from Maersk,IT Services,Denmark,,Unknown,-
+1050,Ibm,2004,Dec,KeyMRO,Procurement Services,France,,Unknown,-
+1051,Ibm,2005,Jan,Systems Research & Development,Identity management,United States,,Unknown,-
+1052,Ibm,2005,Mar,Corio,Application Services,United States,182000000.0,Unknown,-
+1053,Ibm,2005,Apr,Ascential Software Corporation,Enterprise Information Integration,United States,1100000000.0,Unknown,-
+1054,Ibm,2005,May,Gluecode Software,Application Server,United States,,Unknown,-
+1055,Ibm,2005,Jun,Meiosys,Application Management,United States,,Unknown,-
+1056,Ibm,2005,Jul,"PureEdge Solutions, Inc.",Electronic Forms,Canada,,Unknown,-
+1057,Ibm,2005,Jul,Isogon Corporation,Asset Management,United States,,Unknown,-
+1058,Ibm,2005,Aug,DWL,Enterprise Information Integration,United States,,Unknown,-
+1059,Ibm,2005,Oct,"DataPower Technology, Inc.",Service Oriented Architecture (SOA),United States,,Unknown,-
+1060,Ibm,2005,Nov,"iPhrase Systems, Inc.",Information management software,United States,,Unknown,-
+1061,Ibm,2005,Nov,Network Solutions Pvt Ltd,IT Services,India,,Unknown,-
+1062,Ibm,2005,Nov,"Collation, Inc.",Network management,United States,,Unknown,-
+1063,Ibm,2005,Dec,"Bowstreet, Inc.",Portal-based tools,United States,,Unknown,-
+1064,Ibm,2006,Jan,ARGUS Semiconductor Software From INFICON,Semiconductor Manufacturing software,United States,,Unknown,-
+1065,Ibm,2006,Jan,"CIMS Lab, Inc.",IT Financial Management,United States,,Unknown,-
+1066,Ibm,2006,Feb,"Viacore, Inc.",Supply chain optimization,United States,,Unknown,-
+1067,Ibm,2006,Feb,"Micromuse, Inc.",Network management,United States,865000000.0,Unknown,-
+1068,Ibm,2006,Mar,Language Analysis Systems,Identity management,United States,,Unknown,-
+1069,Ibm,2006,May,"BuildForge, Inc.",Software Development,United States,,Unknown,-
+1070,Ibm,2006,May,"Unicorn Solutions, Inc.",Metadata management,United States,,Unknown,-
+1071,Ibm,2006,Jun,Rembo Technology,Installation Software,Switzerland,,Unknown,-
+1072,Ibm,2006,Aug,"Webify Solutions, Inc",Service Oriented Architecture software,United States,,Unknown,-
+1073,Ibm,2006,Sep,Global Value Solutions,IT Services,Brazil,,Unknown,-
+1074,Ibm,2006,Oct,DORANA product line from Ubiquity Pty Limited,Asset Management,Australia,,Unknown,-
+1075,Ibm,2006,Oct,MRO Software,Asset Management,United States,740000000.0,Unknown,-
+1076,Ibm,2006,Oct,FileNet Corporation,Content management software,United States,1600000000.0,Unknown,-
+1077,Ibm,2006,Oct,Internet Security Systems (ISS),Information security,United States,1300000000.0,Unknown,-
+1078,Ibm,2006,Oct,Palisades Technology Partners,Management consulting,United States,,Unknown,-
+1079,Ibm,2007,Jan,"Consul Risk Management, Inc.",Information security,Netherlands,,Unknown,-
+1080,Ibm,2007,Feb,Vallent Corporation,Telecommunications Management,United States,,Unknown,-
+1081,Ibm,2007,Mar,Softek Storage Solutions Corporation,Data Mobility,United States,,Unknown,-
+1082,Ibm,2007,Mar,"BlackDot Networks, Inc.",Enterprise Data Consulting,United States,,Unknown,-
+1083,Ibm,2007,Apr,Unicible,IT Services,Switzerland,460000000.0,Unknown,-
+1084,Ibm,2007,Jul,Watchfire Corporation,Security Software Testing,United States,,Unknown,-
+1085,Ibm,2007,Aug,WebDialogs,Web conferencing and communications,United States,,Unknown,-
+1086,Ibm,2007,Aug,DataMirror Corporation,Change Data Capture,Canada,161000000.0,Unknown,-
+1087,Ibm,2007,Sep,"Qinnova, Inc.",Internet Protocol Television (IPTV),Canada,,Unknown,-
+1088,Ibm,2007,Sep,"Princeton Softech, Inc.",Business Intelligence,United States,,Unknown,-
+1089,Ibm,2007,Oct,NovusCG,Storage Consulting and Technology Services,United States,,Unknown,-
+1090,Ibm,2008,Jan,XIV,Enterprise storage,Israel,300000000.0,Unknown,-
+1091,Ibm,2008,Jan,AptSoft Corporation,Business Intelligence,United States,,Unknown,-
+1092,Ibm,2008,Jan,Solid Information Technology,Database software,United States,,Unknown,-
+1093,Ibm,2008,Jan,Cognos,Business Intelligence,Canada,5000000000.0,Unknown,-
+1094,Ibm,2008,Jan,Arsenal Digital Solutions,Data backup services,United States,,Unknown,-
+1095,Ibm,2008,Feb,Net Integration Technologies Inc.,Business Server Software,Canada,,Unknown,-
+1096,Ibm,2008,Mar,"Encentuate, Inc.",Enterprise Single Sign-On,United States,,Unknown,-
+1097,Ibm,2008,Apr,Telelogic AB,Enterprise software development,Sweden,845000000.0,Unknown,-
+1098,Ibm,2008,Apr,Diligent Technologies,Data De-duplication,United States,200000000.0,Unknown,-
+1099,Ibm,2008,Apr,FilesX,Application Recovery Software,United States,,Unknown,-
+1100,Ibm,2008,Apr,InfoDyne Corporation,Data Feed Connectors,United States,,Unknown,-
+1101,Ibm,2008,Jul,Platform Solutions,"Mainframe, System Z technologies",United States,,Unknown,-
+1102,Ibm,2008,Jul,ILOG,Business Rules Management Systems,France,340000000.0,Unknown,-
+1103,Ibm,2008,Nov,Transitive Corporation,Virtualization Software,United States,,Unknown,-
+1104,Ibm,2009,Jan,Outblaze's E-Mail Service Assets,Online messaging and collaboration,Hong Kong,,Unknown,-
+1105,Ibm,2009,May,Exeros Assets,Data Discovery Software,United States,,Unknown,-
+1106,Ibm,2009,Jul,SPSS Inc.,Statistical analysis software,United States,1200000000.0,Unknown,-
+1107,Ibm,2009,Jul,Ounce Labs,Source code analysis,United States,,Unknown,-
+1108,Ibm,2009,Sep,RedPill Solutions,Analytics and Optimisation,Singapore,,Unknown,-
+1109,Ibm,2009,Nov,Guardium,Database monitoring and protection,United States,,Unknown,-
+1110,Ibm,2009,Dec,Lombardi,Business Process Management,United States,,Unknown,-
+1111,Ibm,2010,Jan,"National Interest Security Company, LLC",Public sector consulting,United States,,Unknown,-
+1112,Ibm,2010,Feb,Initiate Systems,Data integrity software,United States,,Unknown,-
+1113,Ibm,2010,Feb,Intelliden Inc.,Network Automation software,United States,,Unknown,-
+1114,Ibm,2010,Mar,Wilshire Credit Corporation Assets,Mortgage Business Processing Services,United States,,Unknown,-
+1115,Ibm,2010,May,Cast Iron Systems,Cloud Integration,United States,190000000.0,Unknown,-
+1116,Ibm,2010,May,Sterling Commerce,Business software integration,United States,1400000000.0,Unknown,-
+1117,Ibm,2010,Jun,Coremetrics,Web Analytics,United States,,Unknown,-
+1118,Ibm,2010,Jul,"BigFix, Inc.",Security and IT automation software,United States,,Unknown,-
+1119,Ibm,2010,Jul,Storwize,Data Compression,United States,140000000.0,Unknown,-
+1120,Ibm,2010,Aug,Datacap,Data capture and Content Management,United States,,Unknown,-
+1121,Ibm,2010,Aug,Unica Corporation,Marketing planning software,United States,480000000.0,Unknown,-
+1122,Ibm,2010,Sep,OpenPages,Integrated risk management solutions,United States,,Unknown,-
+1123,Ibm,2010,Sep,Netezza,Data warehousing and analytics,United States,1700000000.0,Unknown,-
+1124,Ibm,2010,Sep,BLADE Network Technologies,Networking,United States,,Unknown,-
+1125,Ibm,2010,Oct,PSS Systems,Legal risk management,United States,,Unknown,-
+1126,Ibm,2010,Oct,Clarity Systems,Financial governance,Canada,350000000.0,Unknown,-
+1127,Ibm,2011,Mar,Tririga Inc.,Facility and Real Estate Management,United States,,Unknown,-
+1128,Ibm,2011,Aug,i2 Limited,Intelligence Analytics,United Kingdom,,Unknown,-
+1129,Ibm,2011,Sep,Algorithmics Inc.,Risk Management,Canada,387000000.0,Unknown,-
+1130,Ibm,2011,Oct,Q1 Labs,Security Intelligence,United States,,Unknown,-
+1131,Ibm,2011,Oct,Platform Computing,Cluster and Grid Management Software,Canada,,Unknown,-
+1132,Ibm,2011,Dec,Cúram Software,Smarter Cities,Ireland,,Unknown,-
+1133,Ibm,2011,Dec,DemandTec,Cloud-based Retail Analytics,United States,440000000.0,Unknown,-
+1134,Ibm,2011,Dec,Emptoris,Supply Chain Analytics,United States,,Unknown,-
+1135,Ibm,2012,Jan,Green Hat (software company),Cloud based software testing,United States,,Unknown,-
+1136,Ibm,2012,Jan,Worklight,Software Development Firm,Israel,70000000.0,Unknown,-
+1137,Ibm,2012,Apr,Varicent,Compensation and Sales Performance Management Software Solutions,Canada,,Unknown,-
+1138,Ibm,2012,Apr,Vivisimo,Enterprise Search Software,United States,,Unknown,-
+1139,Ibm,2012,May,Tealeaf Technology,Customer Experience Analytics Software,United States,,Unknown,-
+1140,Ibm,2012,Aug,Texas Memory Systems,Solid State Storage,United States,,Unknown,-
+1141,Ibm,2012,Aug,Kenexa Corporation,Human Capital Solutions,United States,1400000000.0,Unknown,-
+1142,Ibm,2012,Sep,Butterfly Software Ltd.,Data Analysis and Migration Software,United Kingdom,,Unknown,-
+1143,Ibm,2012,Dec,StoredIQ,Big Data Analysis,United States,,Unknown,-
+1144,Ibm,2013,Feb,Star Analytics,Business Analytics,United States,,Unknown,-
+1145,Ibm,2013,Apr,UrbanCode,Software delivery automation,United States,,Unknown,-
+1146,Ibm,2013,Jun,SoftLayer Technologies,Cloud Computing Infrastructure,United States,2000000000.0,Unknown,-
+1147,Ibm,2013,Jul,CSL International,Cloud Computing,Israel,,Unknown,-
+1148,Ibm,2013,Aug,Trusteer,Cyber Security,Israel,1000000000.0,Unknown,-
+1149,Ibm,2013,Sep,Daeja Image Systems,Viewer for document management systems,United Kingdom,,Unknown,-
+1150,Ibm,2013,Oct,The Now Factory,Mobile Networks Big Data Analytics,Ireland,,Unknown,-
+1151,Ibm,2013,Oct,Xtify,In-app mobile messaging and push notification tools,United States,,Unknown,-
+1152,Ibm,2013,Nov,Fiberlink Communications,Mobile Device Management,United States,330000000.0,Unknown,-
+1153,Ibm,2013,Dec,"Aspera, Inc.",Data Transfer Technology,United States,,Unknown,-
+1154,Ibm,2014,Feb,"Cloudant, Inc.",Database-as-a-Service,United States,,Unknown,-
+1155,Ibm,2014,Apr,"Silverpop Systems, Inc.",Behavioral Marketing Automation,United States,,Unknown,-
+1156,Ibm,2014,May,Cognea,Cognitive computing (conversational artificial intelligence platform),United States,,Unknown,-
+1157,Ibm,2014,Jul,CrossIdeas,Cloud Security (Identity and Access Governance),Italy,,Unknown,-
+1158,Ibm,2014,Aug,Lighthouse Security Group,Cloud Security,United States,,Unknown,-
+1159,Ibm,2015,Mar,AlchemyAPI,"Natural language processing, big data",United States,,Unknown,-
+1160,Ibm,2015,Mar,Blekko,"Web Search Engine, Cognitive Computing",United States,,Unknown,-
+1161,Ibm,2015,Apr,Explorys,Healthcare analytics,United States,,Unknown,-
+1162,Ibm,2015,Apr,Phytel,Health management software,United States,,Unknown,-
+1163,Ibm,2015,Jun,Bluebox,Private Cloud as a Service,United States,,Unknown,-
+1164,Ibm,2015,Jul,Compose Inc.,Database as a Service,United States,,Unknown,-
+1165,Ibm,2015,Aug,Merge Healthcare Inc.,Healthcare imaging software,United States,1000000000.0,Unknown,-
+1166,Ibm,2015,Sep,StrongLoop Inc.,Mobile API capabilities,United States,,Unknown,-
+1167,Ibm,2015,Sep,Meteorix LLC,Consulting services for Workday applications,United States,,Unknown,-
+1168,Ibm,2015,Oct,The Weather Company digital assets,"Weather data sources and analytics, related online and mobile products",United States,,Unknown,-
+1169,Ibm,2015,Nov,"Gravitant, Inc",Cloud brokerage software and cloud management,United States,,Unknown,-
+1170,Ibm,2015,Nov,Cleversafe,Object-based storage software,United States,1309000000.0,Unknown,-
+1171,Ibm,2015,Dec,Clearleap,Cloud-based video management,United States,,Unknown,-
+1172,Ibm,2016,Jan,Iris Analytics,Real time transaction fraud detection,Germany,,Unknown,-
+1173,Ibm,2016,Jan,Ustream,Streaming video,United States,,Unknown,-
+1174,Ibm,2016,Jan,Resource/Ammirati,Digital marketing and creative agency,United States,,Unknown,-
+1175,Ibm,2016,Feb,Aperto AG,Digital marketing and creative agency,Germany,,Unknown,-
+1176,Ibm,2016,Feb,ecx.io AG,Digital marketing and creative agency,Germany,,Unknown,-
+1177,Ibm,2016,Feb,Truven Health Analytics,"Provider of cloud-based healthcare data, analytics and insights",United States,2600000000.0,Unknown,-
+1178,Ibm,2016,Feb,Resilient Systems,"Cyber security, incident response platform",United States,,Unknown,-
+1179,Ibm,2016,Mar,Optevia,Specialist provider of Microsoft Dynamics CRM based solutions and associated services to the public sector,United Kingdom,,Unknown,-
+1180,Ibm,2016,Mar,Blue Wolf Group LLC,Salesforce systems integrator and professional services,United States,200000000.0,Unknown,-
+1181,Ibm,2016,Jun,EZSource,Application discovery and dashboard visualization,Israel,,Unknown,-
+1182,Ibm,2016,Sep,Promontory Financial Group,Risk management and regulatory compliance,United States,,Unknown,-
+1183,Ibm,2016,Oct,Sanovi Technologies,Hybrid cloud recovery,India,,Unknown,-
+1184,Ibm,2017,Feb,Agile 3 Solutions,Information security,United States,,Unknown,-
+1185,Ibm,2017,May,Verizon – Cloud services,Cloud services,United States,,Unknown,-
+1186,Ibm,2017,May,XCC (division of TIMETOACT),Collaboration software,Germany,,Unknown,-
+1187,Ibm,2017,Sep,Cloudigo,Data Center Company,Unknown,,Unknown,-
+1188,Ibm,2017,Oct,Vivant Digital,Innovation Consultancy,Australia,,Unknown,-
+1189,Ibm,2018,May,"Armanta, Inc.",Aggregation/analytics software for financial services firms,United States,,Unknown,-
+1190,Ibm,2018,Jun,Oniqua Holdings Pty Ltd.,Intelligent maintenance repair and operations (MRO) solutions,United States,,Unknown,-
+1191,Ibm,2019,Jul,Red Hat,Provider of open source software and solutions,United States,34000000000.0,Unknown,-
+1192,Ibm,2020,Jun,Spanugo,US-based provider of cloud cybersecurity posture management solutions,United States,,Unknown,-
+1193,Ibm,2020,Jul,WDG,IBM to Acquire WDG Automation to Advance AI-Infused Automation Capabilities for Enterprises,Brazil,,Unknown,-
+1194,Ibm,2020,Nov,TruQua Enterprises,Acquisition enhances IBM's expertise in migrating financial platforms to SAP,United States,,Unknown,-
+1195,Ibm,2020,Nov,Instana,Acquisition continues to advance IBM's Hybrid Cloud and AIOps strategy with Application Performance Management and enterprise Observability capabilities,United States,,Unknown,-
+1196,Ibm,2020,Dec,Expertus Technologies Inc.,Digital payments provider,Canada,,Unknown,-
+1197,Ibm,2020,Dec,Nordcloud,Acquisition enhances IBM's Hybrid Cloud Consulting capabilities,Finland,,Unknown,-
+1198,Ibm,2021,Jan,7Summits,Acquisition drives digital transformations for Salesforce clients,United States,,Unknown,-
+1199,Ibm,2021,Jan,Taos,Acquisition to expand hybrid cloud consulting services,United States,,Unknown,-
+1200,Ibm,2021,Apr,myInvenio,Acquisition to help Organizations Use AI-powered Automation to Better Streamline Business Processes,Italy,,Unknown,-
+1201,Ibm,2021,May,Waeg,Acquisition to expand Salesforce consulting services,Unknown,,Unknown,-
+1202,Ibm,2021,Jun,Turbonomic,Acquisition to expand AAIOps (the use of AI to automate IT Operations) to application and infrastructure observability,United States,,Unknown,-
+1203,Ibm,2021,Jul,BoxBoat Technologies,DevOps consultancy and enterprise Kubernetes certified service provider,United States,,Unknown,-
+1204,Ibm,2021,Jul,"Bluetab Solutions Group, S.L.",Hybrid cloud data and analytics consulting,Spain,,Unknown,-
+1205,Adobe,1990,Mar,Emerald City Software,-,Unknown,,Unknown,-
+1206,Adobe,1990,Jun,BluePoint Technologies,-,Unknown,,Unknown,-
+1207,Adobe,1992,Jun,LaserTools-Language Tech,-,Unknown,,Unknown,-
+1208,Adobe,1992,Jun,OCR Systems,-,Unknown,,Unknown,-
+1209,Adobe,1994,Aug,Aldus Corporation,-,Unknown,437676000.0,Unknown,-
+1210,Adobe,1994,Sep,LaserTools,-,Unknown,,Unknown,-
+1211,Adobe,1995,-,Photoshop,-,Unknown,,Unknown,-
+1212,Adobe,1995,Oct,Frame Technology,-,Unknown,566567000.0,Unknown,-
+1213,Adobe,1996,May,Ares Software,-,Unknown,,Unknown,-
+1214,Adobe,1997,Mar,Sandcastle,-,Unknown,3500000.0,Unknown,-
+1215,Adobe,1997,Sep,HyWay Ferranti,-,Unknown,,Unknown,-
+1216,Adobe,1997,Sep,DigiDox,-,Unknown,,Unknown,-
+1217,Adobe,1999,Jan,GoLive Systems,-,Unknown,,Unknown,-
+1218,Adobe,2001,Dec,Fotiva,-,Unknown,,Unknown,-
+1219,Adobe,2002,Apr,Accelio,-,Unknown,72000000.0,Unknown,-
+1220,Adobe,2003,May,Syntrillium Software,-,Unknown,,Unknown,-
+1221,Adobe,2003,Nov,Yellow Dragon Software-Tech,-,Unknown,,Unknown,-
+1222,Adobe,2004,May,"Q-Link Technologies, Inc.",-,Unknown,,Unknown,-
+1223,Adobe,2004,Dec,OKYZ,-,Unknown,,Unknown,-
+1224,Adobe,2005,Dec,Macromedia,-,Unknown,3573000000.0,Unknown,-
+1225,Adobe,2005,Dec,Navisware,-,Unknown,,Unknown,-
+1226,Adobe,2006,Apr,Trade and Technologies France,-,Unknown,,Unknown,-
+1227,Adobe,2006,Jun,Pixmantec,-,Unknown,,Unknown,-
+1228,Adobe,2006,Sep,InterAKT,-,Unknown,,Unknown,-
+1229,Adobe,2006,Oct,Serious Magic Inc.,-,Unknown,,Unknown,-
+1230,Adobe,2007,May,Scene7,-,Unknown,,Unknown,-
+1231,Adobe,2007,Oct,Virtual Ubiquity,-,Unknown,,Unknown,-
+1232,Adobe,2008,Sep,YaWah,-,Unknown,,Unknown,-
+1233,Adobe,2009,Aug,Business Catalyst,-,Unknown,,Unknown,-
+1234,Adobe,2009,Sep,Omniture,-,Unknown,1800000000.0,Unknown,-
+1235,Adobe,2010,Jul,Day Software,-,Unknown,240000000.0,Unknown,-
+1236,Adobe,2011,Jan,Demdex,-,Unknown,,Unknown,-
+1237,Adobe,2011,Jul,EchoSign,-,Unknown,,Unknown,-
+1238,Adobe,2011,Sep,Iridas Technology,-,Unknown,,Unknown,-
+1239,Adobe,2011,Oct,Nitobi,-,Unknown,,Unknown,-
+1240,Adobe,2011,Oct,Typekit,-,Unknown,,Unknown,-
+1241,Adobe,2011,Nov,Auditude,-,Unknown,120000000.0,Unknown,-
+1242,Adobe,2011,Nov,Efficient Frontier Technology,-,Unknown,,Unknown,-
+1243,Adobe,2012,Dec,Behance Inc.,-,Unknown,,Unknown,-
+1244,Adobe,2013,Jul,Neolane,-,Unknown,600000000.0,Unknown,-
+1245,Adobe,2013,Jul,Satellite,-,Unknown,,Unknown,-
+1246,Adobe,2014,Sep,Aviary,-,Unknown,,Unknown,-
+1247,Adobe,2015,Jan,Fotolia,-,Unknown,800000000.0,Unknown,-
+1248,Adobe,2015,Jun,Mixamo,-,Unknown,,Unknown,-
+1249,Adobe,2016,May,Livefyre,-,Unknown,,Unknown,-
+1250,Adobe,2016,Nov,TubeMogul,-,Unknown,540000000.0,Unknown,-
+1251,Adobe,2018,Apr,Sayspring,-,Unknown,,Unknown,-
+1252,Adobe,2018,Apr,Uru,-,Unknown,,Unknown,-
+1253,Adobe,2018,May,Magento,-,Unknown,1680000000.0,Unknown,-
+1254,Adobe,2018,Sep,Marketo,-,Unknown,4750000000.0,Unknown,-
+1255,Adobe,2019,Jan,Allegorithmic,-,Unknown,,Unknown,-
+1256,Adobe,2020,Nov,Workfront,-,Unknown,1500000000.0,Unknown,-
+1257,Facebook,2005,Aug,facebook.com domain name,-,United States,200000.0,Unknown,name change from Thefacebook.com
+1258,Facebook,2007,Jul,Parakey,-,United States,,Unknown,Facebook Mobile
+1259,Facebook,2008,Jun,ConnectU,-,United States,31000000.0,Unknown,-
+1260,Facebook,2009,Aug,FriendFeed,-,United States,47500000.0,Unknown,-
+1261,Facebook,2010,Feb,Octazen,-,Malaysia,,Unknown,Websluths
+1262,Facebook,2010,Mar,Divvyshot,-,United States,,Unknown,Facebook Photos
+1263,Facebook,2010,May,Friendster patents,-,United States,40000000.0,Unknown,-
+1264,Facebook,2010,May,ShareGrove,-,United States,,Unknown,Facebook Groups
+1265,Facebook,2010,Jul,Zenbe,-,United States,,Unknown,Facebook Messenger
+1266,Facebook,2010,Jul,Nextstop,-,United States,2500000.0,Unknown,-
+1267,Facebook,2010,Aug,Chai Labs,-,United States,10000000.0,Unknown,-
+1268,Facebook,2010,Aug,Hot Potato,-,United States,10000000.0,Unknown,Facebook Places
+1269,Facebook,2010,Oct,Drop.io,-,United States,10000000.0,Unknown,-
+1270,Facebook,2010,Nov,FB.com domain name,-,United States,8500000.0,Unknown,-
+1271,Facebook,2011,Jan,Rel8tion,-,United States,,Unknown,-
+1272,Facebook,2011,Mar,Beluga,-,United States,,Unknown,Facebook Messenger
+1273,Facebook,2011,Mar,Snaptu,-,Ireland,70000000.0,Unknown,Mobile
+1274,Facebook,2011,Mar,RecRec,-,United States,,Unknown,-
+1275,Facebook,2011,Apr,DayTum,-,United States,,Unknown,-
+1276,Facebook,2011,Jun,Sofa,-,Netherlands,,Unknown,-
+1277,Facebook,2011,Jun,MailRank,-,United States,,Unknown,-
+1278,Facebook,2011,Aug,Push Pop Press,-,United States,,Unknown,-
+1279,Facebook,2011,Oct,Friend.ly,-,United States,,Unknown,-
+1280,Facebook,2011,Nov,Strobe,-,United States,,Unknown,Mobile engineering team
+1281,Facebook,2011,Dec,Gowalla,-,United States,,Unknown,-
+1282,Facebook,2012,Feb,Caffeinatedmind,-,United States,,Unknown,-
+1283,Facebook,2012,Apr,Instagram,-,United States,1000000000.0,Unknown,-
+1284,Facebook,2012,Apr,Tagtile,-,United States,,Unknown,-
+1285,Facebook,2012,May,Glancee,-,United States,,Unknown,-
+1286,Facebook,2012,May,Lightbox.com,-,United Kingdom,,Unknown,-
+1287,Facebook,2012,May,Karma,-,United States,,Unknown,Facebook Gifts
+1288,Facebook,2012,Jun,Face.com,-,Ireland,100000000.0,Unknown,-
+1289,Facebook,2012,Jul,Spool,-,United States,,Unknown,Mobile engineering team
+1290,Facebook,2012,Jul,Acrylic Software,-,Canada,,Unknown,Facebook's design team
+1291,Facebook,2012,Aug,Threadsy,-,United States,,Unknown,-
+1292,Facebook,2013,Feb,Atlas Solutions,-,United States,100000000.0,Unknown,-
+1293,Facebook,2013,Mar,osmeta,-,United States,,Unknown,-
+1294,Facebook,2013,Mar,Storylane (Mixtent),-,United States,,Unknown,-
+1295,Facebook,2013,Mar,Hot Studio,-,United States,,Unknown,-
+1296,Facebook,2013,Apr,Spaceport,-,United States,,Unknown,-
+1297,Facebook,2013,Apr,Parse,-,United States,85000000.0,Unknown,-
+1298,Facebook,2013,Jul,Monoidics,-,United Kingdom,,Unknown,-
+1299,Facebook,2013,Aug,Jibbigo,-,United States,,Unknown,-
+1300,Facebook,2013,Oct,Onavo,-,Ireland,,Unknown,-
+1301,Facebook,2013,Dec,SportStream,-,United States,,Unknown,-
+1302,Facebook,2014,Jan,Little Eye Labs,-,India,15000000.0,Unknown,-
+1303,Facebook,2014,Jan,Branch,-,United States,15000000.0,Unknown,-
+1304,Facebook,2014,Feb,WhatsApp,-,United States,19000000000.0,Unknown,-
+1305,Facebook,2014,Mar,Oculus VR,-,United States,2000000000.0,Unknown,-
+1306,Facebook,2014,Mar,Ascenta,-,United Kingdom,20000000.0,Unknown,-
+1307,Facebook,2014,Apr,ProtoGeo Oy,-,Finland,,Unknown,-
+1308,Facebook,2014,Aug,PrivateCore,-,United States,,Unknown,-
+1309,Facebook,2014,Aug,LiveRail,-,United States,,Unknown,-
+1310,Facebook,2014,Aug,WaveGroup Sound,-,United States,,Unknown,-
+1311,Facebook,2015,Jan,Wit.ai,-,United States,,Unknown,-
+1312,Facebook,2015,Jan,Quickfire Networks,-,United States,,Unknown,-
+1313,Facebook,2015,Mar,"TheFind, Inc.",-,United States,,Unknown,-
+1314,Facebook,2015,May,Surreal Vision,-,United Kingdom,,Unknown,-
+1315,Facebook,2015,Oct,Endaga,-,United States,,Unknown,-
+1316,Facebook,2015,Jul,Pebbles,-,Ireland,60000000.0,Unknown,-
+1317,Facebook,2016,Mar,MSQRD (Masquerade),-,Belarus,,Unknown,-
+1318,Facebook,2016,May,Two Big Ears,-,United Kingdom,,Unknown,-
+1319,Facebook,2016,Sep,Nascent Objects,-,United States,,Unknown,-
+1320,Facebook,2016,Oct,Infiniled,-,Ireland,,Unknown,-
+1321,Facebook,2016,Nov,CrowdTangle,-,United States,,Unknown,-
+1322,Facebook,2016,Nov,Faciometrics,-,United States,,Unknown,-
+1323,Facebook,2016,Nov,Zurich Eye,-,Unknown,,Unknown,Oculus VR
+1324,Facebook,2017,Jul,Ozlo,-,United States,,Unknown,Facebook Messenger
+1325,Facebook,2017,Aug,Fayteq AG,-,Unknown,,Unknown,Facebook Live
+1326,Facebook,2017,Oct,tbh,-,United States,,Unknown,-
+1327,Facebook,2018,Jan,Confirm,-,United States,,Unknown,-
+1328,Facebook,2018,Jul,Bloomsbury AI,-,United Kingdom,30000000.0,Unknown,-
+1329,Facebook,2018,Jul,Redkix,-,Ireland,100000000.0,Unknown,Workplace by Facebook
+1330,Facebook,2018,Aug,Vidpresso,-,United States,,Unknown,-
+1331,Facebook,2018,Nov,Dreambit,-,Unknown,,Unknown,-
+1332,Facebook,2019,Feb,Chainspace,-,United Kingdom,,Unknown,Facebook Blockchain
+1333,Facebook,2019,Feb,GrokStyle,-,United States,,Unknown,-
+1334,Facebook,2019,Sep,Servicefriend,-,Ireland,,Unknown,Novi
+1335,Facebook,2019,Sep,CTRL-labs,-,United States,,Unknown,Facebook Reality Labs
+1336,Facebook,2019,Sep,Packagd,-,United States,,Unknown,List of Facebook features § Marketplace
+1337,Facebook,2019,Nov,Beat Games,-,Czech Republic,,Unknown,Oculus Studio
+1338,Facebook,2019,Dec,PlayGiga,-,Spain,70000000.0,Unknown,-
+1339,Facebook,2020,Feb,Sanzaru Games,-,United States,,Unknown,Oculus Studio
+1340,Facebook,2020,Feb,Scape Technologies,-,United Kingdom,40000000.0,Unknown,Facebook Reality Labs
+1341,Facebook,2020,May,Giphy,-,United States,400000000.0,Unknown,Instagram
+1342,Facebook,2020,Jun,Mapillary,-,Sweden,,Unknown,-
+1343,Facebook,2020,Jun,Ready at Dawn,-,United States,,Unknown,Oculus Studio
+1344,Facebook,2020,Sep,Lemnis Technologies,-,Singapore,,Unknown,Facebook Reality Labs
+1345,Facebook,2020,Nov,Kustomer,-,United States,1000000000.0,Unknown,-
+1346,Facebook,2021,Apr,Downpour Interactive,-,United States,,Unknown,Oculus Studio
+1347,Facebook,2021,Jun,Unit 2 Games,-,United Kingdom,,Unknown,Facebook Gaming
+1348,Facebook,2021,Jun,BigBox VR,-,United States,,Unknown,Oculus Studio
+1349,Facebook,2021,Oct,AI.Reverie,-,United States,,Unknown,-
+1350,Redhat,1999,Jul,Atomic Vision,Website design,Unknown,,Unknown,-
+1351,Redhat,1999,Jul,Delix Computer GmbH-Linux Div,Computers and software,Unknown,,Unknown,-
+1352,Redhat,2000,Jan,Cygnus Solutions Limited,"gcc, gdb, binutils",Unknown,674444000.0,Unknown,-
+1353,Redhat,2000,May,Bluecurve,IT management software,Unknown,37107000.0,Unknown,-
+1354,Redhat,2000,Aug,Wirespeed Communications,Internet software,Unknown,83963000.0,Unknown,-
+1355,Redhat,2000,Aug,Hell's Kitchen Systems,Internet software,Unknown,85624000.0,Unknown,-
+1356,Redhat,2000,Sep,C2Net,Internet software,Unknown,39983000.0,Unknown,-
+1357,Redhat,2001,Feb,Akopia,Ecommerce websites,Unknown,,Unknown,-
+1358,Redhat,2001,Feb,Planning Technologies,Consulting,Unknown,47000000.0,Unknown,-
+1359,Redhat,2002,Feb,ArsDigita,Assets and employees,Unknown,,Unknown,-
+1360,Redhat,2002,Oct,NOCpulse,Software,Unknown,,Unknown,-
+1361,Redhat,2003,Dec,Sistina Software,"GFS, LVM, DM",Unknown,31000000.0,Unknown,-
+1362,Redhat,2004,Sep,The Netscape Security-Certain Asts,Certain assets,Unknown,,Unknown,-
+1363,Redhat,2006,Jun,JBoss,Middleware,Unknown,420000000.0,Unknown,-
+1364,Redhat,2007,Jun,MetaMatrix,Information management software,Unknown,,Unknown,-
+1365,Redhat,2007,Jun,Mobicents,Telecommunications software,Unknown,,Unknown,-
+1366,Redhat,2008,Mar,Amentra,Consulting,Unknown,,Unknown,-
+1367,Redhat,2008,Jun,Identyx,Software,Unknown,,Unknown,-
+1368,Redhat,2008,Sep,Qumranet,"KVM, RHEV, SPICE",Unknown,107000000.0,Unknown,-
+1369,Redhat,2010,Nov,Makara,Enterprise software,Unknown,,Unknown,-
+1370,Redhat,2011,Oct,Gluster,GlusterFS,Unknown,136000000.0,Unknown,-
+1371,Redhat,2012,Jun,FuseSource,Enterprise integration software,Unknown,,Unknown,-
+1372,Redhat,2012,Aug,Polymita,Enterprise software,Unknown,,Unknown,-
+1373,Redhat,2012,Dec,ManageIQ,Orchestration software,Unknown,104000000.0,Unknown,-
+1374,Redhat,2014,Jan,The CentOS Project,CentOS,Unknown,,Unknown,-
+1375,Redhat,2014,Apr,Inktank Storage,Ceph,Unknown,175000000.0,Unknown,-
+1376,Redhat,2014,Jun,eNovance,OpenStack Integration Services,Unknown,95000000.0,Unknown,-
+1377,Redhat,2014,Sep,FeedHenry,Mobile Application Platform,Unknown,82000000.0,Unknown,-
+1378,Redhat,2015,Oct,Ansible,"Configuration management, Orchestration engine",Unknown,,Unknown,-
+1379,Redhat,2016,Jun,3scale,API management,Unknown,,Unknown,-
+1380,Redhat,2017,May,Codenvy,Cloud software,Unknown,,Unknown,-
+1381,Redhat,2017,Jul,Permabit,Data deduplication and compression,Unknown,,Unknown,-
+1382,Redhat,2018,Jan,CoreOS,Management of containerized application:Container Linux by CoreOS,Unknown,250000000.0,Unknown,-
+1383,Redhat,2018,Nov,NooBaa,Cloud storage technology,Unknown,,Unknown,-
+1384,Redhat,2021,Jan,StackRox,Container management software,Unknown,,Unknown,-
+1385,Disney,1957,-,"Disneyland, Inc.",-,Unknown,562500.0,Unknown,-
+1386,Disney,1960,-,"Disneyland, Inc.",-,Unknown,7500000.0,Unknown,-
+1387,Disney,1965,-,WED Enterprisespark designing and engineering division,-,Unknown,,Unknown,-
+1388,Disney,1982,-,Retlaw Enterprisesparks transportation division,-,Unknown,42600000.0,Unknown,-
+1389,Disney,1987,-,Wrather Corporation,-,Unknown,,Unknown,-
+1390,Disney,1988,-,Wrather Corporation,-,Unknown,,Unknown,-
+1391,Disney,1996,Feb,Capital Cities/ABC Inc.,-,Unknown,19000000000.0,Unknown,-
+1392,Disney,1998,Apr,Starwave,-,Unknown,400000000.0,Unknown,-
+1393,Disney,1999,Jul,Infoseek,-,Unknown,1770000000.0,Unknown,-
+1394,Disney,2001,Oct,Fox Family Worldwide,-,Unknown,2900000000.0,Unknown,-
+1395,Disney,2004,Feb,The Muppets and Bear in the Big Blue House,-,Unknown,75000000.0,Unknown,-
+1396,Disney,2006,May,Pixar,-,Unknown,7400000000.0,Unknown,-
+1397,Disney,2008,Dec,Jetix Europe,-,Unknown,,Unknown,-
+1398,Disney,2009,Apr,Hulu,-,Unknown,,Unknown,-
+1399,Disney,2009,Dec,Marvel,-,Unknown,4000000000.0,Unknown,-
+1400,Disney,2012,Dec,Lucasfilm,-,Unknown,4000000000.0,Unknown,-
+1401,Disney,2014,-,Maker Studios,-,Unknown,450000000.0,Unknown,-
+1402,Disney,2017,-,BAMTech,-,Unknown,2580000000.0,Unknown,-
+1403,Disney,2019,Mar,21st Century Fox,-,Unknown,71300000000.0,Unknown,-
+1404,Citrix,1997,Sep,DataPac Australasia,Server-based computing,Australia,,Unknown,Citrix WinFrame
+1405,Citrix,1998,Mar,Insignia NTrigue,Server-based computing and consumer electronics,United States,,Unknown,Citrix WinFrame
+1406,Citrix,1998,Jun,APM,Java developer,Unknown,,Unknown,Citrix WinFrame and MetaFrame
+1407,Citrix,1998,Jul,VDOnet,Internet film broadcasting,Israel,,Unknown,Video/audio server technology
+1408,Citrix,1999,Jul,Viewsoft,Software developer for web-based application,United States,,Unknown,Application Linking and Embedding (ALE) software
+1409,Citrix,2000,Feb,Innovex Group,Internet consulting company,United States,,Unknown,Citrix Worldwide Customer Service
+1410,Citrix,2001,May,Sequoia Software Corporation,XML-based portal software developer,United States,,Unknown,Citrix NFuse and Metaframe
+1411,Citrix,2004,Mar,Expertcity,GoToMyPC and GoToMeeting platform developer,United States,,Unknown,SaaS
+1412,Citrix,2004,Dec,Net6,SSL VPN technology,United States,,Unknown,SSL Access Gateway and Citrix’s MetaFrame Access Suite
+1413,Citrix,2005,Aug,Netscaler,Application acceleration hardware vendor,United States,,Unknown,Citrix NetScaler
+1414,Citrix,2005,Nov,Teros,Firewall vendor,United States,,Unknown,Citrix NetScaler Application Firewall
+1415,Citrix,2006,May,Reflectent,Edgesight desktop applications performance-monitoring software developer.,United States,,Unknown,"Citrix Web applications performance-measuring software, core client-server applications, Presentation Server"
+1416,Citrix,2006,Aug,Orbital Data,WAN optimization,United States,,Unknown,Citrix WANScaler
+1417,Citrix,2007,Jan,Ardence Inc.,Server provisioning software developer,United States,,Unknown,"Citrix’s Management Systems Group, Provisioning Server"
+1418,Citrix,2007,Mar,thinGenius,Load testing software,United States,,Unknown,Presentation Server and virtual software delivery
+1419,Citrix,2007,Feb,Aurema]],E-commerce,Australia,,Unknown,Greater support for Presentation Server running on Microsoft Longhorn Server
+1420,Citrix,2007,Jun,Caymas Systems,Identity-based access control,United States,,Unknown,Citrix SSL VPN (enhanced)
+1421,Citrix,2007,Sep,QuickTree,XML security,United States,,Unknown,"NetScaler application-acceleration platform, WANScaler WAN-optimization gear, and Citrix Access Gateway SSL VPN device"
+1422,Citrix,2007,Oct,XenSource,Desktop and server virtualization,Unknown,,Unknown,Desktop and server virtualization. XenSource became part of Citrix’s Virtualization & Management Division.
+1423,Citrix,2008,May,sepagoPROFILE,Profile management technology developer,Germany,,Unknown,"Citrix XenDesktop, XenApp, and User Profile Manager"
+1424,Citrix,2008,Mar,Deterministics Network,Software-based scalable secure network acceleration and bandwidth management,United States,,Unknown,Citrix Deterministics Network
+1425,Citrix,2009,-,Vidsoft,High definition video streaming,Germany,,Unknown,"HDFaces within GoToMeeting, GoToWebinar, and GoToTraining"
+1426,Citrix,2008,Nov,Vapps,High definition audio conference call equipment,United States,,Unknown,GoToMeeting
+1427,Citrix,2010,Feb,Paglo Labs,SaaS-based IT management,United States,,Unknown,GoToManage
+1428,Citrix,2010,Aug,VMLogix Inc.,Virtualization automation and management,United States,,Unknown,XenServer
+1429,Citrix,2011,Feb,Netviewer,SaaS vendor in collaboration and IT services,Germany,,Unknown,Citrix’s online services division
+1430,Citrix,2011,Feb,EMS-Cortex,Cloud services provisioning and management,New Zealand,,Unknown,"XenApp, Cloud Portal Services Manager"
+1431,Citrix,2011,May,Kaviza,Virtual desktop infrastructure (VDI) developer,United States,,Unknown,VDI-in-a-box
+1432,Citrix,2011,Jul,Cloud.com,Cloud computing,United States,,Unknown,"Citrix CloudPlatform OpenStack, open source cloud stack"
+1433,Citrix,2011,Aug,RingCube,Personalized virtual desktop,United States,,Unknown,XenDesktop
+1434,Citrix,2011,Oct,ShareFile,Enterprise file-sharing solution,United States,,Unknown,ShareFile
+1435,Citrix,2011,Oct,App-DNA,Software migration,Unknown,,Unknown,Citrix Desktop Transformation Model
+1436,Citrix,2012,Feb,Apere,Network security,United States,,Unknown,"Software as a service (SaaS), Single sign-on Security (SSO)"
+1437,Citrix,2012,Apr,Podio,Cloud-based social network for businesses,Denmark,,Unknown,GoTo cloud services
+1438,Citrix,2012,May,Virtual Computer,Virtual desktop technology,United States,,Unknown,XenClient
+1439,Citrix,2012,Jul,Bytemobile,Mobile data and video optimization,United States,,Unknown,NetScaler
+1440,Citrix,2012,Sep,Beetil,Cloud-based service desk technology provider,New Zealand,,Unknown,GoToAssist
+1441,Citrix,2013,Jan,Zenprise,Mobile device management,United States,,Unknown,XenMobile
+1442,Citrix,2013,Sep,Byte Squared,iPad document editing,Unknown,,Unknown,ShareFile
+1443,Citrix,2013,Dec,Skytide,iPad document editing,Unknown,,Unknown,ByteMobile
+1444,Citrix,2014,Jan,FrameHawk,Mobile delivery of virtual desktop,United States,,Unknown,HDX technology for XenApp and XenDesktop
+1445,Citrix,2014,May,ScaleXtreme,Application management,United States,,Unknown,Workspace Services
+1446,Citrix,2014,Aug,Virtual,Android and IOS virtualization,United States,,Unknown,Enterprise mobility products
+1447,Citrix,2014,Oct,RightSignature,Online signing tools,United States,,Unknown,ShareFile
+1448,Citrix,2014,Nov,Solid Instance,Microsoft Windows virtual application delivery,United States,,Unknown,Virtual desktop delivery
+1449,Citrix,2014,Dec,Octoblu,Networking,United States,,Unknown,Citrix Octoblu
+1450,Citrix,2015,Jan,Sanbolic,Storage virtualization,United States,,Unknown,Melio
+1451,Citrix,2015,Apr,Grasshopper,Telephone services,United States,,Unknown,"GoToMeeting, GoToTraining, GoToWebinar, ShareFile, and OpenVoice"
+1452,Citrix,2016,Sep,Norskale,UEM and application performance optimization,France,,Unknown,"XenApp, XenDesktop"
+1453,Citrix,2017,Jan,Unidesk,-,United States,,Unknown,"XenApp, XenDesktop"
+1454,Citrix,2018,Feb,Cedexis,Intelligent traffic management,France,,Unknown,Citrix ITM
+1455,Citrix,2021,Mar,Wrike,Project management,United States,,Unknown,Citrix Workspace
