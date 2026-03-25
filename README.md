@@ -1,4 +1,4 @@
-# 📊 M&A Acquisitions Portfolio
+# 📊 M&A Tech Company Acquisitions Portfolio
 
 A comprehensive end-to-end data engineering and analytics project focusing on Mergers and Acquisitions (M&A) data. This project covers the entire pipeline from data cleaning and exploration to database management, API development, and interactive dashboard visualization.
 
