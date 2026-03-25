@@ -2,6 +2,9 @@
 
 A comprehensive end-to-end data engineering and analytics project focusing on Mergers and Acquisitions (M&A) data. This project covers the entire pipeline from data cleaning and exploration to database management, API development, and interactive dashboard visualization.
 
+# Dataset
+Link to dataset: https://www.kaggle.com/datasets/shivamb/company-acquisitions-7-top-companies 
+
 ## 🚀 Features
 
 - **Data Exploration:** In-depth analysis using Jupyter Notebooks to uncover trends in M&A activities.
