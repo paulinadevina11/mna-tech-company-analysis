@@ -1,35 +1,35 @@
-# 📊 M&A Tech Company Acquisitions Portfolio
+# M&A Tech Company Acquisitions Portfolio
 
 A comprehensive end-to-end data engineering and analytics project focusing on Mergers and Acquisitions (M&A) data. This project covers the entire pipeline from data cleaning and exploration to database management, API development, and interactive dashboard visualization.
 
 # Dataset
 Link to dataset: https://www.kaggle.com/datasets/shivamb/company-acquisitions-7-top-companies 
 
-## 🚀 Features
+## Features
 
 - **Data Exploration:** In-depth analysis using Jupyter Notebooks to uncover trends in M&A activities.
 - **Automated Database Setup:** Scalable MySQL database implementation with automated data migration from CSV.
 - **RESTful API:** A robust FastAPI backend to serve processed acquisition data and insights.
-- **Interactive Dashboard:** Dynamic Streamlit dashboard with Plotly visualizations for real-time monitoring of M&A trends.
-- **Search & Filter:** Capability to search for companies and filter acquisitions by year and country.
+- **Interactive Dashboard:** Standalone HTML dashboard (Chart.js) with dynamic insights, drill-down by acquirer, and multi-field filtering — no server required, just open the file.
+- **Search & Filter:** Search by company name and filter by year range, country, acquirer, and business field.
 
-## 🛠 Tech Stack
+## Tech Stack
 
-- **Languange:** Python 🐍
+- **Languange:** Python 
 - **Analysis:** Jupyter Notebook, Pandas, NumPy
 - **Database:** MySQL, SQLAlchemy
 - **Backend API:** FastAPI, Uvicorn
-- **Frontend Dashboard:** Streamlit, Plotly
+- **Frontend Dashboard:** Static HTML + Chart.js (data embedded, no build step)
 - **Data:** CSV processing
 
-## 📁 Directory Structure
+## Directory Structure
 
 ```text
 MnA Portfolio/
 ├── api/                  # FastAPI implementation
 │   └── main.py           # API endpoints and logic
-├── dashboards/           # Streamlit dashboard implementation
-│   └── dashboard.py      # Dashboard UI and visualizations
+├── dashboards/           # Static dashboard
+│   └── dashboard.html    # Self-contained HTML/Chart.js dashboard (data embedded)
 ├── data/                 # Dataset storage
 │   ├── clean_acquisitions.csv
 │   └── acquisitions_update_2021.csv
@@ -39,7 +39,7 @@ MnA Portfolio/
     └── ExploratoryData.ipynb
 ```
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### 1. Prerequisites
 - Python 3.8+
@@ -47,7 +47,7 @@ MnA Portfolio/
 
 ### 2. Install Dependencies
 ```bash
-pip install pandas fastapi sqlalchemy pymysql streamlit plotly uvicorn
+pip install pandas fastapi sqlalchemy pymysql uvicorn
 ```
 
 ### 3. Database Setup
@@ -57,7 +57,7 @@ pip install pandas fastapi sqlalchemy pymysql streamlit plotly uvicorn
 python "database setup/database.py"
 ```
 
-## 🏃 How to Run
+## How to Run
 
 ### Run the API
 ```bash
@@ -67,13 +67,9 @@ python main.py
 *The API will be available at `http://localhost:8000`*
 
 ### Run the Dashboard
-```bash
-cd dashboards
-streamlit run dashboard.py
-```
-*The dashboard will open in your default browser.*
+Just open `dashboards/dashboard.html` in a browser (double-click or drag into a browser window). No server or dependencies needed — the data is embedded directly in the file.
 
-## 📈 Key Insights
+## Key Insights
 
 - **Market Growth:** Significant increase in M&A activities post-2000, coinciding with the digital era.
 - **Industry Leaders:** Domination of large tech companies in the acquisition space.
